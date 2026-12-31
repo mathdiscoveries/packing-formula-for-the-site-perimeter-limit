@@ -1,0 +1,345 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "small_polyomino_bound",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "local_pair_collisions",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "witness_54_cell",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "gadget_families",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "clipped_diamond_sum_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "clipped_diamond_sum_2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "clipped_diamond_sum_8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "clipped_diamond_sum_32",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "clipped_diamond_sum_128",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "clipped_diamond_limit",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "heptagon_cost",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "heptagon_area_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "heptagon_ratio_1",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "heptagon_area_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "heptagon_ratio_5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "heptagon_area_28",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "heptagon_ratio_28",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "heptagon_area_100",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "heptagon_ratio_100",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "heptagon_beats_1_39_at_k28",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "heptagon_below_upper",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "heptagon_k100_floor",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "holes_25x25",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "diamond_holes_family",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {},
+  "values": {
+    "B_10": {
+      "auxiliary": false,
+      "key": "B_10",
+      "note": "Exact minimum site perimeter B(10)",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "B_12": {
+      "auxiliary": false,
+      "key": "B_12",
+      "note": "Exact minimum site perimeter B(12)",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "B_4": {
+      "auxiliary": false,
+      "key": "B_4",
+      "note": "Exact minimum site perimeter B(4)",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "B_6": {
+      "auxiliary": false,
+      "key": "B_6",
+      "note": "Exact minimum site perimeter B(6)",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "B_8": {
+      "auxiliary": false,
+      "key": "B_8",
+      "note": "Exact minimum site perimeter B(8)",
+      "ratio": null,
+      "raw": "7",
+      "tex": "7",
+      "word": "seven"
+    },
+    "S_402_dec": {
+      "auxiliary": false,
+      "key": "S_402_dec",
+      "note": "Six-decimal floor lower bound on S_402 from k=100 equal-k heptagon packing",
+      "ratio": null,
+      "raw": "0.025882",
+      "tex": "0.025882",
+      "word": null
+    },
+    "S_402_frac": {
+      "auxiliary": false,
+      "key": "S_402_frac",
+      "note": "Exact reduced rational lower bound on S_402 from k=100 equal-k heptagon packing",
+      "ratio": null,
+      "raw": "7673/296450",
+      "tex": "7673/296450",
+      "word": null
+    },
+    "admissible_polyominoes_10": {
+      "auxiliary": false,
+      "key": "admissible_polyominoes_10",
+      "note": "Hole-free admissible fixed polyominoes with at most 10 cells",
+      "ratio": null,
+      "raw": "48315",
+      "tex": "48{,}315",
+      "word": "forty-eight thousand three hundred fifteen"
+    },
+    "fixed_polyominoes_10": {
+      "auxiliary": false,
+      "key": "fixed_polyominoes_10",
+      "note": "Total fixed polyominoes with at most 10 cells",
+      "ratio": null,
+      "raw": "50148",
+      "tex": "50{,}148",
+      "word": "fifty thousand one hundred forty-eight"
+    },
+    "heptagon_k_threshold": {
+      "auxiliary": false,
+      "key": "heptagon_k_threshold",
+      "note": "Least k for which the equal-k (4k+2)-rectangle heptagon family beats 1/39",
+      "ratio": null,
+      "raw": "28",
+      "tex": "28",
+      "word": "twenty-eight"
+    },
+    "heptagon_m_threshold": {
+      "auxiliary": false,
+      "key": "heptagon_m_threshold",
+      "note": "Rectangle count 4k+2 at the equal-k threshold k=28 beating 1/39",
+      "ratio": null,
+      "raw": "114",
+      "tex": "114",
+      "word": "one hundred fourteen"
+    },
+    "holes_D": {
+      "auxiliary": false,
+      "key": "holes_D",
+      "note": "Negative D = 8b - 3p for 4-connected 25x25 odd-odd-hole polyomino",
+      "ratio": null,
+      "raw": "-76",
+      "tex": "-76",
+      "word": "minus seventy-six"
+    },
+    "holes_b": {
+      "auxiliary": false,
+      "key": "holes_b",
+      "note": "Site perimeter of 4-connected 25x25 odd-odd-hole polyomino",
+      "ratio": null,
+      "raw": "244",
+      "tex": "244",
+      "word": "two hundred forty-four"
+    },
+    "holes_p": {
+      "auxiliary": false,
+      "key": "holes_p",
+      "note": "Edge perimeter of 4-connected 25x25 odd-odd-hole polyomino",
+      "ratio": null,
+      "raw": "676",
+      "tex": "676",
+      "word": "six hundred seventy-six"
+    },
+    "lim_conj_dec": {
+      "auxiliary": false,
+      "key": "lim_conj_dec",
+      "note": "Four-decimal approximation of refuted 3/(2*sqrt(2))",
+      "ratio": null,
+      "raw": "1.0607",
+      "tex": "1.0607",
+      "word": null
+    },
+    "lim_hept_dec": {
+      "auxiliary": false,
+      "key": "lim_hept_dec",
+      "note": "Four-decimal approximation of sqrt(154)/16 = 1/(8*sqrt(2/77))",
+      "ratio": null,
+      "raw": "0.7756",
+      "tex": "0.7756",
+      "word": null
+    },
+    "lim_high_dec": {
+      "auxiliary": false,
+      "key": "lim_high_dec",
+      "note": "Four-decimal approximation of sqrt(39)/8",
+      "ratio": null,
+      "raw": "0.7806",
+      "tex": "0.7806",
+      "word": null
+    },
+    "lim_low_dec": {
+      "auxiliary": false,
+      "key": "lim_low_dec",
+      "note": "Four-decimal approximation of sqrt(8/15)",
+      "ratio": null,
+      "raw": "0.7303",
+      "tex": "0.7303",
+      "word": null
+    },
+    "local_request_pairs": {
+      "auxiliary": false,
+      "key": "local_request_pairs",
+      "note": "Coincident local request pairs verified across symmetries",
+      "ratio": null,
+      "raw": "258",
+      "tex": "258",
+      "word": "two hundred fifty-eight"
+    },
+    "min_D_10": {
+      "auxiliary": false,
+      "key": "min_D_10",
+      "note": "Minimum D = 8b - 3p over admissible polyominoes with at most 10 cells",
+      "ratio": null,
+      "raw": "20",
+      "tex": "20",
+      "word": "twenty"
+    },
+    "witness_D": {
+      "auxiliary": false,
+      "key": "witness_D",
+      "note": "Value of D = 8b - 3p for 54-cell witness",
+      "ratio": null,
+      "raw": "174",
+      "tex": "174",
+      "word": "one hundred seventy-four"
+    },
+    "witness_b": {
+      "auxiliary": false,
+      "key": "witness_b",
+      "note": "Site perimeter of 54-cell witness",
+      "ratio": null,
+      "raw": "45",
+      "tex": "45",
+      "word": "forty-five"
+    },
+    "witness_cells": {
+      "auxiliary": false,
+      "key": "witness_cells",
+      "note": "Cell count of perpendicular-departure witness",
+      "ratio": null,
+      "raw": "54",
+      "tex": "54",
+      "word": "fifty-four"
+    },
+    "witness_p": {
+      "auxiliary": false,
+      "key": "witness_p",
+      "note": "Edge perimeter of 54-cell witness",
+      "ratio": null,
+      "raw": "62",
+      "tex": "62",
+      "word": "sixty-two"
+    }
+  }
+}
