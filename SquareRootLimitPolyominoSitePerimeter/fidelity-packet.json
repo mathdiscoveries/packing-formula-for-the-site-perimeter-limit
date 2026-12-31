@@ -1,0 +1,459 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "SquareRootLimitPolyominoSitePerimeter.AdmissibleHoleFree",
+      "type": "Finset (ℤ × ℤ) → Prop",
+      "value": "fun (P : Finset (ℤ × ℤ)) =>\n  (SimpleGraph.induce (↑P) SquareRootLimitPolyominoSitePerimeter.cellGraph).Connected ∧\n    (SimpleGraph.induce (↑P)ᶜ SquareRootLimitPolyominoSitePerimeter.cellGraph).Connected",
+      "value_typed": "fun (P : Finset (ℤ × ℤ)) =>\n  (SimpleGraph.induce (↑P : Set (ℤ × ℤ)) SquareRootLimitPolyominoSitePerimeter.cellGraph).Connected ∧\n    (SimpleGraph.induce (↑P : Set (ℤ × ℤ))ᶜ SquareRootLimitPolyominoSitePerimeter.cellGraph).Connected"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "kind": "def",
+      "name": "SquareRootLimitPolyominoSitePerimeter.IsComputableReal",
+      "type": "ℝ → Prop",
+      "value": "fun (x : ℝ) =>\n  ∃ (f : ℕ → ℕ) (g : ℕ → ℕ), Computable f ∧ Computable g ∧ ∀ (k : ℕ), |x - (↑(f k) - ↑(g k)) / (↑k + 1)| ≤ 1 / (↑k + 1)",
+      "value_typed": "fun (x : ℝ) =>\n  ∃ (f : ℕ → ℕ) (g : ℕ → ℕ),\n    Computable f ∧ Computable g ∧ ∀ (k : ℕ), |x - ((↑(f k) : ℝ) - (↑(g k) : ℝ)) / ((↑k : ℝ) + 1)| ≤ 1 / ((↑k : ℝ) + 1)"
+    },
+    {
+      "kind": "def",
+      "name": "SquareRootLimitPolyominoSitePerimeter.IsSimplePolygon",
+      "type": "{n : ℕ} → Polygon (ℝ × ℝ) n → Prop",
+      "value": "fun {n : ℕ} (K : Polygon (ℝ × ℝ) n) =>\n  3 ≤ n ∧\n    K.HasNondegenerateEdges ∧\n      (∀ (i : Fin n), Polygon.edgeSet ℝ K i ∩ Polygon.edgeSet ℝ K ((finRotate n) i) = {K.vertices ((finRotate n) i)}) ∧\n        ∀ (i j : Fin n),\n          j ≠ i → j ≠ (finRotate n) i → i ≠ (finRotate n) j → Disjoint (Polygon.edgeSet ℝ K i) (Polygon.edgeSet ℝ K j)",
+      "value_typed": "fun {n : ℕ} (K : Polygon (ℝ × ℝ) n) =>\n  3 ≤ n ∧\n    K.HasNondegenerateEdges ∧\n      (∀ (i : Fin n),\n          Polygon.edgeSet ℝ K i ∩ Polygon.edgeSet ℝ K ((finRotate n : Fin n → Fin n) i) =\n            {K.vertices ((finRotate n : Fin n → Fin n) i)}) ∧\n        ∀ (i j : Fin n),\n          j ≠ i →\n            j ≠ (finRotate n : Fin n → Fin n) i →\n              i ≠ (finRotate n : Fin n → Fin n) j → Disjoint (Polygon.edgeSet ℝ K i) (Polygon.edgeSet ℝ K j)"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "x₀",
+              "type": "ℝ"
+            },
+            {
+              "binder": "explicit",
+              "name": "x₁",
+              "type": "ℝ"
+            },
+            {
+              "binder": "explicit",
+              "name": "y₀",
+              "type": "ℝ"
+            },
+            {
+              "binder": "explicit",
+              "name": "y₁",
+              "type": "ℝ"
+            },
+            {
+              "binder": "explicit",
+              "name": "hx",
+              "type": "x₀ < x₁"
+            },
+            {
+              "binder": "explicit",
+              "name": "hy",
+              "type": "y₀ < y₁"
+            },
+            {
+              "binder": "explicit",
+              "name": "vertical",
+              "type": "Bool"
+            },
+            {
+              "binder": "explicit",
+              "name": "free",
+              "type": "Bool"
+            }
+          ],
+          "name": "SquareRootLimitPolyominoSitePerimeter.MarkedRectangle.mk",
+          "type": "(x₀ x₁ y₀ y₁ : ℝ) → x₀ < x₁ → y₀ < y₁ → Bool → Bool → SquareRootLimitPolyominoSitePerimeter.MarkedRectangle"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "x₀",
+          "projection": "SquareRootLimitPolyominoSitePerimeter.MarkedRectangle.x₀",
+          "type": "ℝ"
+        },
+        {
+          "binder": "explicit",
+          "name": "x₁",
+          "projection": "SquareRootLimitPolyominoSitePerimeter.MarkedRectangle.x₁",
+          "type": "ℝ"
+        },
+        {
+          "binder": "explicit",
+          "name": "y₀",
+          "projection": "SquareRootLimitPolyominoSitePerimeter.MarkedRectangle.y₀",
+          "type": "ℝ"
+        },
+        {
+          "binder": "explicit",
+          "name": "y₁",
+          "projection": "SquareRootLimitPolyominoSitePerimeter.MarkedRectangle.y₁",
+          "type": "ℝ"
+        },
+        {
+          "binder": "explicit",
+          "name": "hx",
+          "projection": "SquareRootLimitPolyominoSitePerimeter.MarkedRectangle.hx",
+          "type": "x₀ < x₁"
+        },
+        {
+          "binder": "explicit",
+          "name": "hy",
+          "projection": "SquareRootLimitPolyominoSitePerimeter.MarkedRectangle.hy",
+          "type": "y₀ < y₁"
+        },
+        {
+          "binder": "explicit",
+          "name": "vertical",
+          "projection": "SquareRootLimitPolyominoSitePerimeter.MarkedRectangle.vertical",
+          "type": "Bool"
+        },
+        {
+          "binder": "explicit",
+          "name": "free",
+          "projection": "SquareRootLimitPolyominoSitePerimeter.MarkedRectangle.free",
+          "type": "Bool"
+        }
+      ],
+      "kind": "structure",
+      "name": "SquareRootLimitPolyominoSitePerimeter.MarkedRectangle",
+      "type": "Type"
+    },
+    {
+      "kind": "def",
+      "name": "SquareRootLimitPolyominoSitePerimeter.MarkedRectangle.HasEndIn",
+      "type": "SquareRootLimitPolyominoSitePerimeter.MarkedRectangle → Set (ℝ × ℝ) → Prop",
+      "value": "fun (R : SquareRootLimitPolyominoSitePerimeter.MarkedRectangle) (B : Set (ℝ × ℝ)) =>\n  if R.vertical = true then Set.Icc R.x₀ R.x₁ ×ˢ {R.y₀} ⊆ B ∨ Set.Icc R.x₀ R.x₁ ×ˢ {R.y₁} ⊆ B\n  else {R.x₀} ×ˢ Set.Icc R.y₀ R.y₁ ⊆ B ∨ {R.x₁} ×ˢ Set.Icc R.y₀ R.y₁ ⊆ B"
+    },
+    {
+      "kind": "def",
+      "name": "SquareRootLimitPolyominoSitePerimeter.MarkedRectangle.area",
+      "type": "SquareRootLimitPolyominoSitePerimeter.MarkedRectangle → ℝ",
+      "value": "fun (R : SquareRootLimitPolyominoSitePerimeter.MarkedRectangle) => (R.x₁ - R.x₀) * (R.y₁ - R.y₀)"
+    },
+    {
+      "kind": "def",
+      "name": "SquareRootLimitPolyominoSitePerimeter.MarkedRectangle.carrier",
+      "type": "SquareRootLimitPolyominoSitePerimeter.MarkedRectangle → Set (ℝ × ℝ)",
+      "value": "fun (R : SquareRootLimitPolyominoSitePerimeter.MarkedRectangle) => Set.Icc R.x₀ R.x₁ ×ˢ Set.Icc R.y₀ R.y₁"
+    },
+    {
+      "kind": "def",
+      "name": "SquareRootLimitPolyominoSitePerimeter.MarkedRectangle.inner",
+      "type": "SquareRootLimitPolyominoSitePerimeter.MarkedRectangle → Set (ℝ × ℝ)",
+      "value": "fun (R : SquareRootLimitPolyominoSitePerimeter.MarkedRectangle) => Set.Ioo R.x₀ R.x₁ ×ˢ Set.Ioo R.y₀ R.y₁"
+    },
+    {
+      "kind": "def",
+      "name": "SquareRootLimitPolyominoSitePerimeter.MarkedRectangle.width",
+      "type": "SquareRootLimitPolyominoSitePerimeter.MarkedRectangle → ℝ",
+      "value": "fun (R : SquareRootLimitPolyominoSitePerimeter.MarkedRectangle) =>\n  if R.vertical = true then R.x₁ - R.x₀ else R.y₁ - R.y₀"
+    },
+    {
+      "constructors": [
+        {
+          "arguments": [
+            {
+              "binder": "explicit",
+              "name": "polygon",
+              "type": "Polygon (ℝ × ℝ) n"
+            },
+            {
+              "binder": "explicit",
+              "name": "rect",
+              "type": "Fin k → SquareRootLimitPolyominoSitePerimeter.MarkedRectangle"
+            },
+            {
+              "binder": "explicit",
+              "name": "simple",
+              "type": "SquareRootLimitPolyominoSitePerimeter.IsSimplePolygon polygon"
+            },
+            {
+              "binder": "explicit",
+              "name": "inside",
+              "type": "∀ (i : Fin k), (rect i).carrier ⊆ SquareRootLimitPolyominoSitePerimeter.polygonDisk polygon"
+            },
+            {
+              "binder": "explicit",
+              "name": "disjoint",
+              "type": "∀ (i j : Fin k), i ≠ j → Disjoint (rect i).inner (rect j).inner"
+            },
+            {
+              "binder": "explicit",
+              "name": "freeEnd",
+              "type": "∀ (i : Fin k), (rect i).free = true → (rect i).HasEndIn (Polygon.boundary ℝ polygon)"
+            }
+          ],
+          "name": "SquareRootLimitPolyominoSitePerimeter.Packing.mk",
+          "type": "{n k : ℕ} →\n  (polygon : Polygon (ℝ × ℝ) n) →\n    (rect : Fin k → SquareRootLimitPolyominoSitePerimeter.MarkedRectangle) →\n      SquareRootLimitPolyominoSitePerimeter.IsSimplePolygon polygon →\n        (∀ (i : Fin k), (rect i).carrier ⊆ SquareRootLimitPolyominoSitePerimeter.polygonDisk polygon) →\n          (∀ (i j : Fin k), i ≠ j → Disjoint (rect i).inner (rect j).inner) →\n            (∀ (i : Fin k), (rect i).free = true → (rect i).HasEndIn (Polygon.boundary ℝ polygon)) →\n              SquareRootLimitPolyominoSitePerimeter.Packing n k"
+        }
+      ],
+      "fields": [
+        {
+          "binder": "explicit",
+          "name": "polygon",
+          "projection": "SquareRootLimitPolyominoSitePerimeter.Packing.polygon",
+          "type": "Polygon (ℝ × ℝ) n"
+        },
+        {
+          "binder": "explicit",
+          "name": "rect",
+          "projection": "SquareRootLimitPolyominoSitePerimeter.Packing.rect",
+          "type": "Fin k → SquareRootLimitPolyominoSitePerimeter.MarkedRectangle"
+        },
+        {
+          "binder": "explicit",
+          "name": "simple",
+          "projection": "SquareRootLimitPolyominoSitePerimeter.Packing.simple",
+          "type": "SquareRootLimitPolyominoSitePerimeter.IsSimplePolygon polygon"
+        },
+        {
+          "binder": "explicit",
+          "name": "inside",
+          "projection": "SquareRootLimitPolyominoSitePerimeter.Packing.inside",
+          "type": "∀ (i : Fin k), (rect i).carrier ⊆ SquareRootLimitPolyominoSitePerimeter.polygonDisk polygon"
+        },
+        {
+          "binder": "explicit",
+          "name": "disjoint",
+          "projection": "SquareRootLimitPolyominoSitePerimeter.Packing.disjoint",
+          "type": "∀ (i j : Fin k), i ≠ j → Disjoint (rect i).inner (rect j).inner"
+        },
+        {
+          "binder": "explicit",
+          "name": "freeEnd",
+          "projection": "SquareRootLimitPolyominoSitePerimeter.Packing.freeEnd",
+          "type": "∀ (i : Fin k), (rect i).free = true → (rect i).HasEndIn (Polygon.boundary ℝ polygon)"
+        }
+      ],
+      "kind": "structure",
+      "name": "SquareRootLimitPolyominoSitePerimeter.Packing",
+      "type": "ℕ → ℕ → Type"
+    },
+    {
+      "kind": "def",
+      "name": "SquareRootLimitPolyominoSitePerimeter.Packing.area",
+      "type": "{n k : ℕ} → SquareRootLimitPolyominoSitePerimeter.Packing n k → ℝ",
+      "value": "fun {n k : ℕ} (Q : SquareRootLimitPolyominoSitePerimeter.Packing n k) => ∑ i : Fin k, (Q.rect i).area"
+    },
+    {
+      "equations": [
+        {
+          "name": "SquareRootLimitPolyominoSitePerimeter.Packing.cost.eq_1",
+          "statement": "∀ {n k : ℕ} (Q : SquareRootLimitPolyominoSitePerimeter.Packing n k), Q.cost = 2 * SquareRootLimitPolyominoSitePerimeter.polygonLength Q.polygon + Q.paidWidth / 2"
+        }
+      ],
+      "kind": "def",
+      "name": "SquareRootLimitPolyominoSitePerimeter.Packing.cost",
+      "type": "{n k : ℕ} → SquareRootLimitPolyominoSitePerimeter.Packing n k → ℝ",
+      "value": "fun {n k : ℕ} (Q : SquareRootLimitPolyominoSitePerimeter.Packing n k) =>\n  2 * SquareRootLimitPolyominoSitePerimeter.polygonLength Q.polygon + Q.paidWidth / 2"
+    },
+    {
+      "kind": "def",
+      "name": "SquareRootLimitPolyominoSitePerimeter.Packing.paidWidth",
+      "type": "{n k : ℕ} → SquareRootLimitPolyominoSitePerimeter.Packing n k → ℝ",
+      "value": "fun {n k : ℕ} (Q : SquareRootLimitPolyominoSitePerimeter.Packing n k) =>\n  ∑ i : Fin k, if (Q.rect i).free = true then 0 else (Q.rect i).width"
+    },
+    {
+      "kind": "def",
+      "name": "SquareRootLimitPolyominoSitePerimeter.cellGraph",
+      "type": "SimpleGraph (ℤ × ℤ)",
+      "value": "SimpleGraph.fromRel fun (c d : ℤ × ℤ) => d ∈ SquareRootLimitPolyominoSitePerimeter.nbrs c"
+    },
+    {
+      "kind": "def",
+      "name": "SquareRootLimitPolyominoSitePerimeter.continuumPackingSup",
+      "type": "ℝ",
+      "value": "sSup SquareRootLimitPolyominoSitePerimeter.feasibleAreas"
+    },
+    {
+      "kind": "def",
+      "name": "SquareRootLimitPolyominoSitePerimeter.continuumPackingSupBounded",
+      "type": "ℕ → ℝ",
+      "value": "fun (m : ℕ) => sSup (SquareRootLimitPolyominoSitePerimeter.feasibleAreasBounded m)"
+    },
+    {
+      "kind": "def",
+      "name": "SquareRootLimitPolyominoSitePerimeter.edgePerim",
+      "type": "Finset (ℤ × ℤ) → ℕ",
+      "value": "fun (P : Finset (ℤ × ℤ)) => ∑ c ∈ P, {d ∈ SquareRootLimitPolyominoSitePerimeter.nbrs c | d ∉ P}.card"
+    },
+    {
+      "kind": "def",
+      "name": "SquareRootLimitPolyominoSitePerimeter.feasibleAreas",
+      "type": "Set ℝ",
+      "value": "{A : ℝ | ∃ (n : ℕ) (k : ℕ) (Q : SquareRootLimitPolyominoSitePerimeter.Packing n k), Q.cost ≤ 1 ∧ Q.area = A}"
+    },
+    {
+      "kind": "def",
+      "name": "SquareRootLimitPolyominoSitePerimeter.feasibleAreasBounded",
+      "type": "ℕ → Set ℝ",
+      "value": "fun (m : ℕ) =>\n  {A : ℝ |\n    ∃ (n : ℕ) (k : ℕ) (Q : SquareRootLimitPolyominoSitePerimeter.Packing n k), n ≤ m ∧ k ≤ m ∧ Q.cost ≤ 1 ∧ Q.area = A}"
+    },
+    {
+      "kind": "def",
+      "name": "SquareRootLimitPolyominoSitePerimeter.minSitePerim",
+      "type": "ℕ → ℕ",
+      "value": "fun (p : ℕ) =>\n  sInf\n    {b : ℕ |\n      ∃ (P : Finset (ℤ × ℤ)),\n        SquareRootLimitPolyominoSitePerimeter.AdmissibleHoleFree P ∧\n          SquareRootLimitPolyominoSitePerimeter.edgePerim P = p ∧ SquareRootLimitPolyominoSitePerimeter.sitePerim P = b}"
+    },
+    {
+      "kind": "def",
+      "name": "SquareRootLimitPolyominoSitePerimeter.nbrs",
+      "type": "ℤ × ℤ → Finset (ℤ × ℤ)",
+      "value": "fun (c : ℤ × ℤ) => {(c.1 + 1, c.2), (c.1 - 1, c.2), (c.1, c.2 + 1), (c.1, c.2 - 1)}"
+    },
+    {
+      "kind": "def",
+      "name": "SquareRootLimitPolyominoSitePerimeter.polygonDisk",
+      "type": "{n : ℕ} → Polygon (ℝ × ℝ) n → Set (ℝ × ℝ)",
+      "value": "fun {n : ℕ} (K : Polygon (ℝ × ℝ) n) =>\n  Polygon.boundary ℝ K ∪\n    {x : ℝ × ℝ | x ∉ Polygon.boundary ℝ K ∧ Bornology.IsBounded (connectedComponentIn (Polygon.boundary ℝ K)ᶜ x)}"
+    },
+    {
+      "kind": "def",
+      "name": "SquareRootLimitPolyominoSitePerimeter.polygonLength",
+      "type": "{n : ℕ} → Polygon (ℝ × ℝ) n → ℝ",
+      "value": "fun {n : ℕ} (K : Polygon (ℝ × ℝ) n) =>\n  ∑ i : Fin n,\n    max |(K.vertices ((finRotate n) i)).1 - (K.vertices i).1| |(K.vertices ((finRotate n) i)).2 - (K.vertices i).2|",
+      "value_typed": "fun {n : ℕ} (K : Polygon (ℝ × ℝ) n) =>\n  ∑ i : Fin n,\n    max |(K.vertices ((finRotate n : Fin n → Fin n) i)).1 - (K.vertices i).1|\n      |(K.vertices ((finRotate n : Fin n → Fin n) i)).2 - (K.vertices i).2|"
+    },
+    {
+      "kind": "def",
+      "name": "SquareRootLimitPolyominoSitePerimeter.sitePerim",
+      "type": "Finset (ℤ × ℤ) → ℕ",
+      "value": "fun (P : Finset (ℤ × ℤ)) => (P.biUnion SquareRootLimitPolyominoSitePerimeter.nbrs \\ P).card"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "SquareRootLimitPolyominoSitePerimeter.IsComputableReal",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SquareRootLimitPolyominoSitePerimeter.Packing.cost",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SquareRootLimitPolyominoSitePerimeter.conjectured_constant_refuted",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SquareRootLimitPolyominoSitePerimeter.conjectured_constant_refuted",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SquareRootLimitPolyominoSitePerimeter.continuumPackingSup",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SquareRootLimitPolyominoSitePerimeter.continuumPackingSupBounded",
+      "details": [
+        "SupSet.sSup"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SquareRootLimitPolyominoSitePerimeter.limit_enclosure",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SquareRootLimitPolyominoSitePerimeter.limit_enclosure",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SquareRootLimitPolyominoSitePerimeter.minSitePerim",
+      "details": [
+        "InfSet.sInf"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "SquareRootLimitPolyominoSitePerimeter.polyomino_min_site_perimeter_limit_and_bounds",
+      "details": [
+        "HDiv.hDiv",
+        "HDiv.hDiv at Real"
+      ],
+      "kind": "division_operator"
+    },
+    {
+      "declaration": "SquareRootLimitPolyominoSitePerimeter.polyomino_min_site_perimeter_limit_and_bounds",
+      "details": [
+        "Real.sqrt"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "SquareRootLimitPolyominoSitePerimeter.conjectured_constant_refuted",
+      "statement": "¬Filter.Tendsto (fun (p : ℕ) => (↑(SquareRootLimitPolyominoSitePerimeter.minSitePerim p) - 3 * ↑p / 8) / √↑p) (Filter.atTop ⊓ Filter.principal {p : ℕ | Even p}) (nhds (3 / (2 * √2))) ∧ ∀ᶠ (p : ℕ) in Filter.atTop ⊓ Filter.principal {p : ℕ | Even p}, ↑(SquareRootLimitPolyominoSitePerimeter.minSitePerim p) < 3 * ↑p / 8 + 3 / (2 * √2) * √↑p",
+      "statement_sha256": "687e0aa7f0442a9864c05f3d6dd2f46298987418104679e0800cffad4220b84c",
+      "statement_typed": "¬Filter.Tendsto (fun (p : ℕ) => ((↑(SquareRootLimitPolyominoSitePerimeter.minSitePerim p) : ℝ) - 3 * (↑p : ℝ) / 8) / √(↑p : ℝ)) (Filter.atTop ⊓ Filter.principal {p : ℕ | Even p}) (nhds (3 / (2 * √2))) ∧ ∀ᶠ (p : ℕ) in Filter.atTop ⊓ Filter.principal {p : ℕ | Even p}, (↑(SquareRootLimitPolyominoSitePerimeter.minSitePerim p) : ℝ) < 3 * (↑p : ℝ) / 8 + 3 / (2 * √2) * √(↑p : ℝ)"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "SquareRootLimitPolyominoSitePerimeter.limit_enclosure",
+      "statement": "∃ (c : ℝ), Filter.Tendsto (fun (p : ℕ) => (↑(SquareRootLimitPolyominoSitePerimeter.minSitePerim p) - 3 * ↑p / 8) / √↑p) (Filter.atTop ⊓ Filter.principal {p : ℕ | Even p}) (nhds c) ∧ √(8 / 15) ≤ c ∧ c ≤ √39 / 8",
+      "statement_sha256": "2c3c835e32d0149a66a942b9e99a3ef74e9d99eedca81fded3cec9facf5f63b1",
+      "statement_typed": "∃ (c : ℝ), Filter.Tendsto (fun (p : ℕ) => ((↑(SquareRootLimitPolyominoSitePerimeter.minSitePerim p) : ℝ) - 3 * (↑p : ℝ) / 8) / √(↑p : ℝ)) (Filter.atTop ⊓ Filter.principal {p : ℕ | Even p}) (nhds c) ∧ √(8 / 15) ≤ c ∧ c ≤ √39 / 8"
+    },
+    {
+      "name": "SquareRootLimitPolyominoSitePerimeter.min_site_perimeter_attained",
+      "statement": "(∀ (P : Finset (ℤ × ℤ)), SquareRootLimitPolyominoSitePerimeter.AdmissibleHoleFree P → Even (SquareRootLimitPolyominoSitePerimeter.edgePerim P) ∧ 4 ≤ SquareRootLimitPolyominoSitePerimeter.edgePerim P) ∧ ∀ (p : ℕ), Even p → 4 ≤ p → IsLeast {b : ℕ | ∃ (P : Finset (ℤ × ℤ)), SquareRootLimitPolyominoSitePerimeter.AdmissibleHoleFree P ∧ SquareRootLimitPolyominoSitePerimeter.edgePerim P = p ∧ SquareRootLimitPolyominoSitePerimeter.sitePerim P = b} (SquareRootLimitPolyominoSitePerimeter.minSitePerim p)",
+      "statement_sha256": "904af37c2097413f0a8234f7d83cab1e54dec4c711a10667a5ac7b728c2a1739"
+    },
+    {
+      "name": "SquareRootLimitPolyominoSitePerimeter.packing_suprema_well_defined",
+      "statement": "(SquareRootLimitPolyominoSitePerimeter.feasibleAreas.Nonempty ∧ IsLUB SquareRootLimitPolyominoSitePerimeter.feasibleAreas SquareRootLimitPolyominoSitePerimeter.continuumPackingSup) ∧ ∀ (m : ℕ), 4 ≤ m → (SquareRootLimitPolyominoSitePerimeter.feasibleAreasBounded m).Nonempty ∧ IsLUB (SquareRootLimitPolyominoSitePerimeter.feasibleAreasBounded m) (SquareRootLimitPolyominoSitePerimeter.continuumPackingSupBounded m)",
+      "statement_sha256": "6ee2f78c7cd323b82307959c874f2fddc5ecdc7409529f80a593cd7b6efb1d9e"
+    },
+    {
+      "cast_targets": [
+        "Nat.cast : ℕ → ℝ"
+      ],
+      "name": "SquareRootLimitPolyominoSitePerimeter.polyomino_min_site_perimeter_limit_and_bounds",
+      "statement": "(1 / 39 ≤ SquareRootLimitPolyominoSitePerimeter.continuumPackingSup ∧ SquareRootLimitPolyominoSitePerimeter.continuumPackingSup ≤ 15 / 512) ∧ (∀ (P : Finset (ℤ × ℤ)), SquareRootLimitPolyominoSitePerimeter.AdmissibleHoleFree P → ↑(SquareRootLimitPolyominoSitePerimeter.edgePerim P) ≤ SquareRootLimitPolyominoSitePerimeter.continuumPackingSup * (8 * ↑(SquareRootLimitPolyominoSitePerimeter.sitePerim P) - 3 * ↑(SquareRootLimitPolyominoSitePerimeter.edgePerim P)) ^ 2 + 200 * (8 * ↑(SquareRootLimitPolyominoSitePerimeter.sitePerim P) - 3 * ↑(SquareRootLimitPolyominoSitePerimeter.edgePerim P))) ∧ Filter.Tendsto (fun (p : ℕ) => (↑(SquareRootLimitPolyominoSitePerimeter.minSitePerim p) - 3 * ↑p / 8) / √↑p) (Filter.atTop ⊓ Filter.principal {p : ℕ | Even p}) (nhds (1 / (8 * √SquareRootLimitPolyominoSitePerimeter.continuumPackingSup))) ∧ (∀ (n k : ℕ) (Q : SquareRootLimitPolyominoSitePerimeter.Packing n k), 0 < Q.area → Filter.limsup (fun (p : ℕ) => (8 * ↑(SquareRootLimitPolyominoSitePerimeter.minSitePerim p) - 3 * ↑p) / √↑p) (Filter.atTop ⊓ Filter.principal {p : ℕ | Even p}) ≤ Q.cost / √Q.area ∧ ∀ (ε : ℝ), 0 < ε → ∀ᶠ (p : ℕ) in Filter.atTop ⊓ Filter.principal {p : ℕ | Even p}, (8 * ↑(SquareRootLimitPolyominoSitePerimeter.minSitePerim p) - 3 * ↑p) / √↑p ≤ Q.cost / √Q.area + ε) ∧ (∀ (n : ℕ), 1000 ≤ n → 0 ≤ SquareRootLimitPolyominoSitePerimeter.continuumPackingSup - SquareRootLimitPolyominoSitePerimeter.continuumPackingSupBounded (2 ^ 2 ^ n ^ 40) ∧ SquareRootLimitPolyominoSitePerimeter.continuumPackingSup - SquareRootLimitPolyominoSitePerimeter.continuumPackingSupBounded (2 ^ 2 ^ n ^ 40) ≤ 1000 / ↑n) ∧ (∀ (m : ℕ), 4 ≤ m → IsAlgebraic ℚ (SquareRootLimitPolyominoSitePerimeter.continuumPackingSupBounded m)) ∧ (ComputablePred fun (x : ℕ × ℕ × ℕ) => 4 ≤ x.1 ∧ ↑x.2.1 ≤ ↑x.2.2 * SquareRootLimitPolyominoSitePerimeter.continuumPackingSupBounded x.1) ∧ (ComputablePred fun (x : ℕ × ℕ × ℕ) => 4 ≤ x.1 ∧ ↑x.2.2 * SquareRootLimitPolyominoSitePerimeter.continuumPackingSupBounded x.1 ≤ ↑x.2.1) ∧ SquareRootLimitPolyominoSitePerimeter.IsComputableReal SquareRootLimitPolyominoSitePerimeter.continuumPackingSup",
+      "statement_sha256": "d9cb9a14e29cbdda1e6ed6658b99c1b090607901d6b02f91be09169420536773",
+      "statement_typed": "(1 / 39 ≤ SquareRootLimitPolyominoSitePerimeter.continuumPackingSup ∧ SquareRootLimitPolyominoSitePerimeter.continuumPackingSup ≤ 15 / 512) ∧ (∀ (P : Finset (ℤ × ℤ)), SquareRootLimitPolyominoSitePerimeter.AdmissibleHoleFree P → (↑(SquareRootLimitPolyominoSitePerimeter.edgePerim P) : ℝ) ≤ SquareRootLimitPolyominoSitePerimeter.continuumPackingSup * (8 * (↑(SquareRootLimitPolyominoSitePerimeter.sitePerim P) : ℝ) - 3 * (↑(SquareRootLimitPolyominoSitePerimeter.edgePerim P) : ℝ)) ^ 2 + 200 * (8 * (↑(SquareRootLimitPolyominoSitePerimeter.sitePerim P) : ℝ) - 3 * (↑(SquareRootLimitPolyominoSitePerimeter.edgePerim P) : ℝ))) ∧ Filter.Tendsto (fun (p : ℕ) => ((↑(SquareRootLimitPolyominoSitePerimeter.minSitePerim p) : ℝ) - 3 * (↑p : ℝ) / 8) / √(↑p : ℝ)) (Filter.atTop ⊓ Filter.principal {p : ℕ | Even p}) (nhds (1 / (8 * √SquareRootLimitPolyominoSitePerimeter.continuumPackingSup))) ∧ (∀ (n k : ℕ) (Q : SquareRootLimitPolyominoSitePerimeter.Packing n k), 0 < Q.area → Filter.limsup (fun (p : ℕ) => (8 * (↑(SquareRootLimitPolyominoSitePerimeter.minSitePerim p) : ℝ) - 3 * (↑p : ℝ)) / √(↑p : ℝ)) (Filter.atTop ⊓ Filter.principal {p : ℕ | Even p}) ≤ Q.cost / √Q.area ∧ ∀ (ε : ℝ), 0 < ε → ∀ᶠ (p : ℕ) in Filter.atTop ⊓ Filter.principal {p : ℕ | Even p}, (8 * (↑(SquareRootLimitPolyominoSitePerimeter.minSitePerim p) : ℝ) - 3 * (↑p : ℝ)) / √(↑p : ℝ) ≤ Q.cost / √Q.area + ε) ∧ (∀ (n : ℕ), 1000 ≤ n → 0 ≤ SquareRootLimitPolyominoSitePerimeter.continuumPackingSup - SquareRootLimitPolyominoSitePerimeter.continuumPackingSupBounded (2 ^ 2 ^ n ^ 40) ∧ SquareRootLimitPolyominoSitePerimeter.continuumPackingSup - SquareRootLimitPolyominoSitePerimeter.continuumPackingSupBounded (2 ^ 2 ^ n ^ 40) ≤ 1000 / (↑n : ℝ)) ∧ (∀ (m : ℕ), 4 ≤ m → IsAlgebraic ℚ (SquareRootLimitPolyominoSitePerimeter.continuumPackingSupBounded m)) ∧ (ComputablePred fun (x : ℕ × ℕ × ℕ) => 4 ≤ x.1 ∧ (↑x.2.1 : ℝ) ≤ (↑x.2.2 : ℝ) * SquareRootLimitPolyominoSitePerimeter.continuumPackingSupBounded x.1) ∧ (ComputablePred fun (x : ℕ × ℕ × ℕ) => 4 ≤ x.1 ∧ (↑x.2.2 : ℝ) * SquareRootLimitPolyominoSitePerimeter.continuumPackingSupBounded x.1 ≤ (↑x.2.1 : ℝ)) ∧ SquareRootLimitPolyominoSitePerimeter.IsComputableReal SquareRootLimitPolyominoSitePerimeter.continuumPackingSup"
+    }
+  ]
+}

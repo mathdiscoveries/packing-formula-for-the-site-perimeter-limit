@@ -1,0 +1,2104 @@
+'SquareRootLimitPolyominoSitePerimeter.AdmissibleHoleFree.exists_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.AdmissibleHoleFree.exists_add_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.AdmissibleHoleFree.insert_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.AdmissibleHoleFree.nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.Esc.not_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.Esc.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.Exh.unfoldR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.Frame.exists_of_nbr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.Frame.ext_all' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.Frame.ext_pt' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.Frame.flip_flip' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Charge.Frame.mv_mv' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Charge.Frame.mv_zero' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Charge.Frame.nbrs_pt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.Frame.pt_flip' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Charge.Frame.pt_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.Frame.pt_mv' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Charge.Frame.pt_opp' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Charge.Frame.pt_other' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Charge.Frame.pt_rv' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Charge.Frame.pt_turn' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Charge.Frame.pt_zero' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Charge.Frame.rv_rv' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Charge.Frame.turn_turn' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Charge.IsChain.axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.IsChain.even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.IsChain.exists_ext' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.IsChain.flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.IsChain.kinds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.IsChain.lat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.IsChain.link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.IsChain.nonzero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.IsChain.odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.IsChain.opp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.IsChain.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.IsChain.strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.IsChain.strip'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.IsChain.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.IsChain.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.Joined.symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.On.flip' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Charge.Opn.flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.Opn.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.Opn.mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.OpnA.unfoldR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.OpnB.unfoldR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.OpnL.unfoldR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.OpnT.unfoldR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.Rc.symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.Rc.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.Step.symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.above_eq' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Charge.adj_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.adj_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.adj_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.adj_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.adj_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.all_tri' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.base_of_exposed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.bases_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.blk_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.bounded_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.bounded_oppo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.bounded_str' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.br_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.br_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.br_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.br_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.br_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.br_not' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.br_oppo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.br_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.br_str' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.br_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.card_eq_sum_br' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.card_filter_occ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.card_hor'_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.card_le_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.card_le_of_joined' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.card_le_rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.chains_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.chains_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.charge_exh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.chosen_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.chosen_isChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_E_J1T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_E_J1z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_E_O1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_E_O2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_E_O3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_E_O3K' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_E_O4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_E_S1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_E_S2a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_E_S2b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_E_Xh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_J1T_O1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_J1T_O2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_J1T_O3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_J1T_O3K' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_J1T_O4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_J1T_S1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_J1T_S2a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_J1T_S2b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_J1T_Xh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_J1z_J1T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_J1z_O1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_J1z_O2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_J1z_O3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_J1z_O3K' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_J1z_O4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_J1z_S1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_J1z_S2a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_J1z_S2b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_J1z_Xh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_O1_O2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_O1_O3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_O1_O3K' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_O1_O4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_O1_Xh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_O2_O3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_O2_O3K' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_O2_O4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_O2_Xh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_O3K_O3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_O3K_O4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_O3K_Xh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_O3_O4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_O3_Xh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_O4_Xh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_S1_O1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_S1_O2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_S1_O3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_S1_O3K' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_S1_O4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_S1_S2a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_S1_S2b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_S1_Xh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_S2a_O1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_S2a_O2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_S2a_O3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_S2a_O3K' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_S2a_O4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_S2a_S2b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_S2a_Xh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_S2b_O1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_S2b_O2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_S2b_O3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_S2b_O3K' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_S2b_O4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cl_S2b_Xh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.clampZ_add_one' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.clampZ_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.clampZ_of_mem' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.clampZ_of_not' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.clv_S1v_S1vo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.clv_S1v_Xv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.clv_S1v_Xvo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.clv_S1vo_Xv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.clv_S1vo_Xvo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.clv_Xv_Xvo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.column_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cov_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cov_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cov_of_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cov_of_exposed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cov_of_fil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.cov_of_ot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.diag'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.diag_occ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.dom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.edgePerim_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.edgePerim_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.edgePerim_sum'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.end_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.eq_or_other_of_tri_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.esc_of_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.euler_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.exh_of_exposed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.exists_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.exists_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.exists_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.exists_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.exists_ne_outside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.exists_outside_nbr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.exists_tri' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Charge.exit_ahead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.exit_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.ext_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.ext_flip'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.ext_pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.fil_of_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.fil_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.fil_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.flags_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.flags_tot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.flip_ne' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Charge.four_plain' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Charge.four_sw' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.fsum_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.fsum_str' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.halves_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.hor_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.ind_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.ind_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.ind_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.ind_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.ind_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.inside_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.int_all' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.joined_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.joined_descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.joined_rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.joined_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.joined_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.joined_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.lat_collinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.lat_rv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.le_onSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.link_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.link_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.link_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.link_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.link_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.link_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.link_rev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.links_collinear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.links_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.litE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.litJ1T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.litJ1z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.litO1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.litO2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.litO3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.litO3K' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.litO4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.litS1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.litS1v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.litS1vo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.litS2a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.litS2b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.litXh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.litXv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.litXvo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.liveE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.liveJ1T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.liveJ1z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.liveO1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.liveO2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.liveO3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.liveO3K' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.liveO4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.liveS1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.liveS2a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.liveS2b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.liveXh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.mem_blk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.mem_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.mem_chains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.mem_hor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.mem_hor'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.mem_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.mem_ver' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.name_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.ne_occ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.ne_occ4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.next_ne_across' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.no_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.nonzero_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.not_cov_of_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.not_cov_of_not_region' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.occ_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.occ_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.offset_bounds' does not depend on any axioms
+'SquareRootLimitPolyominoSitePerimeter.Charge.offset_inj' does not depend on any axioms
+'SquareRootLimitPolyominoSitePerimeter.Charge.on_chosen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.on_of_chosen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.on_opp' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Charge.on_self' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Charge.onz_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.open_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.oppo_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.ot_nbr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.outline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.outline_oppo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.parallel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.parallel_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.pay_le_least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.perim_pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.pt_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.rc_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.rc_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.rc_nbr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.rc_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.rc_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.region_coconn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.region_conn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.region_of_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.remote' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.same_cell' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Charge.sg_false' does not depend on any axioms
+'SquareRootLimitPolyominoSitePerimeter.Charge.sg_not' does not depend on any axioms
+'SquareRootLimitPolyominoSitePerimeter.Charge.sg_true' does not depend on any axioms
+'SquareRootLimitPolyominoSitePerimeter.Charge.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.sitePerim_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.spread_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.sqr_flip' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Charge.sqr_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.strS1v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.strS1vo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.strXv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.strXvo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.strs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.strs_tot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.sum_blk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.sum_br' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.sum_hor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.sum_occ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.sum_onSum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.sum_perp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.sum_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.sum_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.sum_ver' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.supp_sideE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.supp_sideN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.supp_sideS' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.supp_sideW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.tot_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.tot_eq_fsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.tot_link_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.tot_oppo_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.triGraph_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.triPerim_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.tri_flip' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Charge.tri_low' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Charge.tri_name' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Charge.tri_name_turn' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Charge.tri_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.tri_other' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Charge.tri_turn' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Charge.tsq_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.tsum_dem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.tsum_least_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.tsum_shift_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.turn_ne_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.two_edgePerim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.two_le_onSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.ver_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.whole_pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.width_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.width_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.zero_of_inn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.zero_of_not_cov' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.zero_of_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.zero_of_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Charge.zero_pt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.edgeSet_plg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.ev_ptT1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.ev_ptT2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.ev_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.ev_vtx1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.ev_vtx2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.holds_allP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.holds_areaF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.holds_bdF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.holds_bodyF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.holds_costF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.holds_crF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.holds_csF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.holds_diskF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.holds_djF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.holds_dsF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.holds_endH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.holds_endV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.holds_feasF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.holds_fin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.holds_freeF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.holds_innF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.holds_insF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.holds_lenF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.holds_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.holds_lubF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.holds_ndF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.holds_onF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.holds_posF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.holds_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.holds_ubF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.holds_widF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.holds_xorL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.mem_boundary_plg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.mem_segment_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.nx_lt' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.on_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.plg_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.plg_rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.pr_allP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.pr_areaF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.pr_bdF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.pr_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.pr_bodyF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.pr_btw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.pr_cmp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.pr_costF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.pr_crF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.pr_csF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.pr_diskF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.pr_djF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.pr_dsF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.pr_endH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.pr_endV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.pr_feasF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.pr_freeF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.pr_innF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.pr_insF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.pr_lenF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.pr_lubF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.pr_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.pr_ndF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.pr_nx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.pr_onF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.pr_posF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.pr_sbtw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.pr_ubF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.pr_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.pr_widF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.pr_zeroF' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.read_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.sum_range_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.val_finRotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.write_body' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.write_polygon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Enc.write_rect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.LatPacking.cost_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.LatPacking.exists_packing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.LatPacking.exists_packing_bdry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.LatPacking.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.LatPacking.trace_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.LatPacking.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.MarkedRectangle.area_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.MarkedRectangle.area_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.MarkedRectangle.width_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.TwoSided.congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.apart_of_inter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.area_add_corners_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.area_le_of_spans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.area_le_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.axial_spans_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.boundary_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.boundary_subset_closure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.boundary_subset_closure_compl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.boundary_twoSided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.carrier_subset_closure_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.closure_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.closure_heptInner_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.closure_subset_disk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.compl_outer_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.convex_halfPlane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.convex_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.cross_add_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.det_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.diagonal_spans_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.disk_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.edgeSet_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.edgeWind_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.edge_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.eq_smul_of_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.exists_ball_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.exists_components' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.exists_dir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.exists_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.exists_packing_of_fintype' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.final_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.flip_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.flip_isSimple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.hept_inter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.hept_isSimple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.isAddHaarMeasure_plane' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.isBounded_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.isClosed_dbox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.isCompact_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.isCompact_edgeSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.isOpen_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.isPreconnected_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.isPreconnected_outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.left_mem_edgeSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.measurableSet_inner' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.mem_closure_dir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.mem_flip_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.mem_flip_edgeSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.mem_hept_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.mem_polygonDisk_iff_odd' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.mem_polygonDisk_iff_winding' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.mem_seg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.mem_segment_of_cross' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.min_facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.no_opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.no_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.not_isBounded_outer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.polygonLength_hept' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.r0' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.r1' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.r2' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.r3' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.r4' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.r5' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.r6' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.ray_mem_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.rays_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.right_mem_edgeSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.segment_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.segment_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.slice_horizontal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.slice_vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.strip_inner_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.strip_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.strips_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.strips_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.subset_closure_component' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.sum_endJump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.sum_free_horizontal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.sum_free_vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.sum_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.tendsto_dir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.twoSided_rays' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.twoSided_rays_opp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.twoSided_rays_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.two_max_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.two_mul_span_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.volume_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.volume_dbox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.volume_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.volume_neg_preimage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.volume_shell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.volume_swap_preimage' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.volume_two_intervals' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.winding_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.winding_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.winding_jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.winding_locallyConstant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Num.winding_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.area_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.area_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.area_le_mul_cost_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.area_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.area_le_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.area_le_supBounded_mul_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.area_le_sup_mul_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.area_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.area_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.cost_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.cost_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.cost_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.dir_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.dir_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.dir_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.few_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.few_rectangles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.freeCount_flip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.loss_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.of_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.paidWidth_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.paid_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.paid_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.paid_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.short_pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.snap_pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.subfamily_dir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.tally_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.tally_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.trim_dir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Packing.width_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Down.der_mem' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.QE.Far.sign_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.aeval_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.algebraic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.algebraic_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.algebraic_of_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.cnsN_cns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.cnsN_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.cnsN_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.code_foldl' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.decidable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.decidable_family' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.encode_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.eventually_holds_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.foldl_code' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.foldl_qstep' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.holds_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.holds_allN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.holds_and' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.holds_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.holds_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.holds_disj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.holds_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.holds_ex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.holds_exN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.holds_iff_qe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.holds_imp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.holds_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.holds_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.holds_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.holds_or' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.holds_tt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.ht_foldl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.ht_pstep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.parse_code' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.parse_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.pr_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.pr_allN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.pr_and' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.pr_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.pr_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.pr_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.pr_disj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.pr_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.pr_ex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.pr_exN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.pr_imp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.pr_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.pr_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.pr_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.pr_of_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.pr_or' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.pr_qe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Fm.primrecPred_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.HD_andD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.HD_elimC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.HD_elimD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.HD_negC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.HD_negD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Inv.abs_lt_of_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Inv.between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.Inv.exists_splice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.addp_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.cl_closed' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.closed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.cns_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.cns_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.cols_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.continuous_pv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.deg0_le' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.deg0_lt_bound' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.der_eq' does not depend on any axioms
+'SquareRootLimitPolyominoSitePerimeter.QE.down_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.ev_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.ev_cmb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.ev_coef' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.ev_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.ev_map_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.ev_mulM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.ev_natM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.ev_negM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.ev_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.ev_scal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.ev_subM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.ev_sumM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.ev_varM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.eventually_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.exists_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.exists_der_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.exists_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.exists_root_of_sign' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.findRoot_spec' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.hasDerivAt_pv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.inj_of_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.lc_of_HC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.length_der' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.length_iter' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.length_le_lvl' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.length_red' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.QE.length_remStep_le' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.length_rem_le' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.look_map' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.QE.mem_assigns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.mem_chain' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.mem_clStep' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.mem_iter_of_length' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.mval_cns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.opposite_of_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pairwise_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_addp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_andD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_chainC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_clStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_coefs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_cols' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_decide_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_decide_and' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_decide_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_decide_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_decide_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_decide_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_decide_not' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_decide_or' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_der' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_elimC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_elimD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_flatMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_foldl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_foldr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_fst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_getD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_getI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_headI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_id' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_isSome' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_ite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_look' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_mulM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_natM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_negD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_negM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_not' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_rem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_remStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_sgn0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_signMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_snd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_some' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_subM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_sumM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_varM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pr_xor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.psgn_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pv_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pv_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pv_coefs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pv_const_of_der' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pv_red' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.pv_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.red_eq' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.rem_of_lt' does not depend on any axioms
+'SquareRootLimitPolyominoSitePerimeter.QE.sgn0_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.sign_add_of_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.sign_between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.sign_const' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.sign_pv_rem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.splice_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.subset_chain' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.subset_iter' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.QE.table_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.Conn.adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.Conn.refl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.Conn.symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.Conn.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.Cov.cross4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.Cov.cross5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.Cov.init' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.Cov.of_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.Cov.pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.Cov.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.Cut.mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.Cut.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.Cut.notMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.Cut.push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.Cut.refl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.Cut.trans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.Good.mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.InT.node' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.IsSym.nbrs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.IsSym.symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.IsUnit4.neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.LatRect.Inner.good' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.Stage.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.across_across' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Real.across_ne' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Real.admissible_cross4' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.admissible_cross5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.admissible_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.admissible_sdiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.ahead_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.all_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.bad_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.base_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.base_coconn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.base_conn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.box_ahead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.card_filter_nbrs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.card_nbrs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.card_places' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.clR_opR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.comb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.conn_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.connected_of_conn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.connected_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.cross4_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.cross4_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.cross5_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.cut_cross4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.cut_cross5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.deg_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.deg_prev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.deg_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.deg_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.edgePerim_base_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.edgePerim_cross4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.edgePerim_cross4_aux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.edgePerim_cross5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.edgePerim_eq_sum_deg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.edgePerim_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.edgePerim_le_four_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.edgePerim_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.erase_std' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.exc_base_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.exists_loc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.exists_network' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.exists_of_not_out' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.exists_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.frInv_fr' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.frInv_mem_nbrs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.frInv_std' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.fr_frInv' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.fr_loc' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.fr_mem_nbrs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.fr_std' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Real.fr_unit' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.fr_zero' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Real.frame_symm_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.free_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.free_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.free_op' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.free_std' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.good_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.good_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.half_std' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.hub_fr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.isSym_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.jrun_fr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.jrun_std' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.le_edgePerim_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.le_of_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.link_std' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.loc_across' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Real.loc_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.loc_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.loc_nbrs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.loc_next' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Real.loc_prev' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Real.loc_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.mem_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.mem_box_of_fr' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.mem_cross4_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.mem_cross5_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.mem_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.mem_jrunZone' does not depend on any axioms
+'SquareRootLimitPolyominoSitePerimeter.Real.mem_nbrs_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.mem_nbrs_sub_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.mem_nodes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.mem_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.mem_ring_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.mem_runZone' does not depend on any axioms
+'SquareRootLimitPolyominoSitePerimeter.Real.mem_zig' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.mk_mem_cross4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.mk_mem_cross5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.mk_mem_nbrs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.nbrs_cross4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.nbrs_cross5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.nbrs_loc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.net_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.net_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.next_prev' does not depend on any axioms
+'SquareRootLimitPolyominoSitePerimeter.Real.nodes_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.notMem_of_notMem_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.notMem_of_not_good' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.not_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.not_out_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.opR_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.orth_dv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.orth_std' does not depend on any axioms
+'SquareRootLimitPolyominoSitePerimeter.Real.orth_unit' does not depend on any axioms
+'SquareRootLimitPolyominoSitePerimeter.Real.out_loc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.out_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.out_prev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.out_zig' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.paid_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.paid_gain' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.paid_op' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.paid_std' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.prev_next' does not depend on any axioms
+'SquareRootLimitPolyominoSitePerimeter.Real.pt_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.pull_symm_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.reach_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.reach_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.ring_isChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.ring_notMem_cross5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.run_fr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.run_std' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.self_notMem_nbrs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.sitePerim_base_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.sitePerim_cross4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.sitePerim_cross5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.sitePerim_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.sitePerim_sdiff_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.sites_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.start_std' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.strip_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.sum_deg_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.sum_wt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.sum_zdeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.zdeg_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.zig_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Real.zig_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Arc.append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Arc.back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Arc.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Arc.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Arc.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Arc.vertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Band.gather' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Band.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Band.slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Change.back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Change.localChange' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Columns.copied_area' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Columns.copied_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Columns.copied_width' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Columns.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Columns.estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Columns.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Columns.total_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Controls.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Controls.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Controls.seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Controls.vertical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Fence.other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Held.loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Installed.congr' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Installed.facing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Layout.contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Layout.flat_graph' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Layout.local_group' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Layout.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Layout.place' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Layout.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Layout.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Mesh.coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Mesh.index_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Mesh.integrate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Mesh.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Mesh.skip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Mesh.weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Move.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Move.origin_at_foot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Move.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Piece.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Port.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Port.stem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.PortGroup.excludes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.PortGroup.order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.PortGroup.rises' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.PortGroup.service' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.PortGroup.times' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Rail.before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Rail.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Rail.draw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Rail.part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Rail.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Rail.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Rail.trapped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Rail.weave' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Raised.above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Raised.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Raised.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Raised.dock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Raised.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Raised.hor_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Raised.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Raised.moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Raised.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Raised.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Raised.steps_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Revision.copyAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Revision.hold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Rises.toSegment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Rises.trapped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Run.append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Run.install' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Run.weaken' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.ScaleData.apos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.ScaleData.budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.ScaleData.error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.ScaleData.fine'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.ScaleData.lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.ScaleData.mpos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.ScaleData.npos' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.ScaleData.pbig' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.ScaleData.pitch_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.ScaleData.pitch_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.ScaleData.pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.ScaleData.ppos' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.ScaleData.slope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.ScaleData.small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.ScaleData.tiny' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Schedule.mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.ShortArc.between' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Stem.avoids' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Survey.area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Survey.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Survey.capacity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Survey.card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Survey.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Survey.sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Survey.slot_at' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Survey.slot_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Survey.sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Survey.wants_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Survey.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Timed.inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Timed.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Timed.outside_lt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Timed.part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Timed.pieceOpen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.Traverses.continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.WindowData.Selected.close' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.WindowData.Selected.disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.WindowData.Selected.lower_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.WindowData.Selected.span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.WindowData.Selected.use' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.WindowData.band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.WindowData.bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.WindowData.chord' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.WindowData.cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.WindowData.enlarged' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.WindowData.far' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.WindowData.from_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.WindowData.live_of_away' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.WindowData.locate_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.WindowData.long_rise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.WindowData.makeGroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.WindowData.near' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.WindowData.nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.WindowData.seam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.WindowData.select' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.WindowData.upright' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.active_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.active_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.arc_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.arc_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.arc_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.arch_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.arch_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.arch_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.arch_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.arch_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.arch_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.arch_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.arch_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.arch_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.arch_wind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.arch_zero_horizontal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.axis_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.chain_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.chain_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.chain_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.chain_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.chain_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.closed_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.common_mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.copy_avoids' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.copy_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.core_avoids' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.demand_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.demand_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.deviation_between' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.deviation_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.enclosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.enclosed_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.end_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.energy_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.energy_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.energy_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.error_of_columns' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.face_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.face_carrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.face_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.face_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.face_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.face_tip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.face_vert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.facing_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.facing_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.facing_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.facing_controls' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.facing_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.facing_dock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.facing_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.facing_horizontal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.facing_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.facing_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.facing_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.facing_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.facing_timed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.facing_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.few_exceptions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.fiber_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.flat_on_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.gapWidth_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.gap_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.graph_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.graph_in_pocket' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.graph_moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.graph_section' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.graph_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.graph_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.grid_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.group_estimate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.grouped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.height_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.histogram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.histogram_paid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.horizontal_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.horizontal_contact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.image_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.inner_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.layout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.legs_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.legs_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.legs_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.legs_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.legs_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.legs_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.line_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.line_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.locate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.long_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.mass_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.mesh_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.mirror_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.mirror_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.mirror_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.mirror_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.mirror_segment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.mirror_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.mirror_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.move_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.move_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.move_stem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.moved_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.moved_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.new_port' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.observed_onto' does not depend on any axioms
+'SquareRootLimitPolyominoSitePerimeter.Regular.old_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.on_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.ordered_disjoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.ordered_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.original_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.packing_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.paidAt_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.paidSum_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.paid_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.paid_mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.paid_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.part_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.path_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.pocket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.portion_clip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.prefix_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.prefix_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.profile_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.profiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.regroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.regular_polygon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.rejoin_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.replacement_clear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.representatives' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.retain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.rising_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.run_segments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.run_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.same_abscissa' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.sample_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.scale_room' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.scheduled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.seam_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.shifted_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.small_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.splice_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.splice_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.splice_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.splice_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.splice_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.splice_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.splice_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.splice_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.splice_wind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.stem_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.step_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.step_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.step_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.step_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.steps_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.strict_profiles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.stripSum_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.stripSum_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.stripSum_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.stripSum_telescope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.survey' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.survey_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.tally_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.time_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.time_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.time_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.timed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.total_portions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.trace_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.trace_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.traversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.trim_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.vel_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.vertical_destination' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.vertical_reduction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.wind_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.wind_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.wind_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.window_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.window_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Regular.window_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.Follows.mark_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.Follows.onSide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.Follows.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.Follows.wind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.Groups.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.Groups.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.HasSquare.joined' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.Joined.connected' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.Joined.mem_right' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.Joined.mono' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.Joined.reachable' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.Joined.refl' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.Joined.self_class' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.Joined.step' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.Joined.symm' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.Joined.trans' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.King.swap' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Round.Samples.flatH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.Samples.flatV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.Samples.ports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.UnitRect.base_in' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.across_across' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Round.across_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.adj_across' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.adj_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.adj_next' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.adj_prev' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.avoid_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.baseSum_across' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.baseSum_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.baseSum_ne' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.block_wind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.card_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.chainWind_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.chainWind_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.chainWind_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.chain_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.change_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.coarse_port' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.coe_fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.comp_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.count_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.crossing_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.ctr_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.ctr_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.edgeWind_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.edgeWind_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.edgeWind_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.ex_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.ex_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.ex_mono_add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.ex_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.exists_piece' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.exists_pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.exists_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.fillSet_compl_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.fillSet_connected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.fillSet_subset_box' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.fine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.fine_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.fine_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.flat_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.flat_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.flat_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.flat_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.group_wind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.int_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.interval_wind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.ite_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.joined_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.joined_col'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.joined_col_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.joined_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.joined_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.joined_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.joined_row'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.joined_row_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.joined_square' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.joined_univ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.joined_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.king_cases' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.mark_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.mark_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.mark_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.mem_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.mem_chain_boundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.mem_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.mem_fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.mem_of_exposed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.mem_seg_pts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.mem_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.next_ne' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Round.next_prev' does not depend on any axioms
+'SquareRootLimitPolyominoSitePerimeter.Round.of_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.onBase_of_meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.onNext_of_meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.onPrev_of_meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.pay_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.perim_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.pieces_of_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.pos_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.pos_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.pos_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.prev_ne' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Round.prev_next' does not depend on any axioms
+'SquareRootLimitPolyominoSitePerimeter.Round.retained_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.rightward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.safe_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.sample_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.sample_wind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.segment_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.segment_y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.side_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.sliceH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.sliceV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.snap_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.snap_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.split_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.step_diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.step_horiz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.step_vert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.subset_fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.subset_fillSet' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.sum_le_of_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.sum_pay_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.swap_mem_segment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.triPerim_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.triPerim_fill_add_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.winding_chainPoly' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Round.winding_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.admissible_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.admissible_fails_hole' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.admissible_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.carrier_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.carrier_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.cellGraph_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.cellGraph_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.continuumPackingSupBounded_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.continuumPackingSupBounded_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.continuumPackingSup_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.continuumPackingSup_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.cost_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.cost_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.countable_isComputableReal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.edgePerim_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.edgePerim_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.exists_not_isComputableReal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.feasibleAreasBounded_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.feasibleAreasBounded_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.feasibleAreas_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.feasibleAreas_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.four_le_sitePerim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.hasEndIn_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.hasEndIn_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.inner_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.inner_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.isComputableReal_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.isComputableReal_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.isSimplePolygon_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.isSimplePolygon_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.markedRectangle_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.markedRectangle_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.minSitePerim_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.minSitePerim_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.min_site_perimeter_attained_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.nbrs_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.nbrs_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.not_connected_of_isolated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.packing_area_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.packing_area_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.packing_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.packing_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.packing_suprema_well_defined_nonvacuous' does not depend on any axioms
+'SquareRootLimitPolyominoSitePerimeter.Sanity.paidWidth_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.paidWidth_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.polygonDisk_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.polygonDisk_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.polygonLength_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.polygonLength_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.polyomino_min_site_perimeter_limit_and_bounds_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.rect_area_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.rect_area_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.sitePerim_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.sitePerim_holds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.width_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Sanity.width_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.OnSq.exists_onTri' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.OnTri.onSq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.apply_finRotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.bdryGraph_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.bdry_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.card_bdry_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.carrier_subset_region' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.col_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.const_of_connected' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.endpoint_or_star' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.ends_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.ends_mem_edgeSet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.eq_of_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.exists_cycle_eq_bdry' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.exists_edge_of_adj' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.exists_ends_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.exists_isCycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.exists_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.exists_polygon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.exists_potential' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.exists_unit_interval' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.finRotate_finRotate_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.hasEndIn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.hasSquare_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.inter_seg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.isBounded_region' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.isClosed_onTri' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.isClosed_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.isClosed_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.len_of_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.len_src_tgt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.lft_ne_rgt' depends on axioms: [propext]
+'SquareRootLimitPolyominoSitePerimeter.Trace.locallyFinite_onTri' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.mem_bdry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.mem_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.mem_iff_of_onTri' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.mem_incid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.mem_region' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.mem_seg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.mem_segment_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.mem_sides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.onSeg_of_onTri' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.pos_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.region_subset_polygonDisk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.region_union_compl' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.row_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.seg_of_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.src_ne_tgt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.star_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.sum_incid_coboundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.sum_incid_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.sum_incid_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.sum_incid_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.Trace.sum_len_bdry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.admissible_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.area_squarePacking' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.bddAbove_feasibleAreas' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.bound_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.bounded_algebraic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.bounded_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.bounded_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.card_exposed_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.ceil_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.cellGraph_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.choose_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.col_reachable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.complexity_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.complexity_large' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.complexity_primrec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.complexity_tendsto' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.computable_of_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.computable_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.conjectured_constant_refuted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.continuumPackingSup_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.cost_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.dist_vertex_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.edge0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.edge1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.edge2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.edge3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.edgePerim_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.edgePerim_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.edgePerim_insert_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.eq_scale_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.error_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.error_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.error_of_few_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.error_of_few_rectangles' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.error_of_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.error_of_vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.error_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.eventually_evenTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.excess_le_of_no_straight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.excess_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.excess_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.excess_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.excess_upper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.exists_admissible_of_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.exists_latPacking_of_admissible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.feasibleAreasBounded_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.finite_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.four_le_edgePerim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.free_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.limit_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.limit_enclosure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.limsup_le_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.lower_approximations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.lower_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.mem_boundary_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.mem_scale_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.mem_tile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.minSitePerim_isLeast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.minSitePerim_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.min_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.min_site_perimeter_attained' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.one_div_39_le_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.one_div_64_mem_bounded' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.one_div_sqrt_sup_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.packing_converse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.packing_suprema_well_defined' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.paidLimit_mono' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.paidWidth_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.polygonDisk_subset_closedBall' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.polygonDisk_subset_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.polygonLength_eq_sum_dist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.polygonLength_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.polygonLength_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.polygonLength_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.polygonLength_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.polyomino_min_site_perimeter_limit_and_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.reachable_of_eq' does not depend on any axioms
+'SquareRootLimitPolyominoSitePerimeter.refute_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.rot0' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.rot1' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.rot2' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.rot3' depends on axioms: [propext, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.row_reachable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.scalePolygon_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.scalePolygon_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.scalePolygon_edgeSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.scalePolygon_isSimple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.segment_horizontal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.segment_vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.sitePerim_insert_top_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.site_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.sqrt_39_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.square_isSimple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.square_subset_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.sum_area_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.supBounded_le_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.sup_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.sup_le_of_lattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.sup_sub_bounded_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.suprema_well_defined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.tendsto_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.tendsto_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.tendsto_sqrt_evenTop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.tile_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.unitPlan_area' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.unitPlan_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareRootLimitPolyominoSitePerimeter.upper_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]

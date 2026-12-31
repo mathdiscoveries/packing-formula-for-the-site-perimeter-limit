@@ -1,0 +1,116 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "0fee841df84a08a43f9584a3f6971f55dbb2aca819d99c561614d165306d0f99",
+    "lake-manifest.json": "c51056955e9bbcc0fe4033b2f92635fe5e93a68be60bcf94bcff6750c6838848",
+    "lakefile.toml": "832aa64a413d1501790d40d266349739746cea21d1e2147230bfed2235377977",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "5974d4e5782fcc2743451162c36d6b4c40365e16a245a3e7de00aecc0bacf82a",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "SquareRootLimitPolyominoSitePerimeter.IsComputableReal",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SquareRootLimitPolyominoSitePerimeter.Packing.cost",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SquareRootLimitPolyominoSitePerimeter.conjectured_constant_refuted",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SquareRootLimitPolyominoSitePerimeter.conjectured_constant_refuted",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SquareRootLimitPolyominoSitePerimeter.continuumPackingSup",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SquareRootLimitPolyominoSitePerimeter.continuumPackingSupBounded",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SquareRootLimitPolyominoSitePerimeter.limit_enclosure",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SquareRootLimitPolyominoSitePerimeter.limit_enclosure",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SquareRootLimitPolyominoSitePerimeter.minSitePerim",
+        "details": [
+          "InfSet.sInf"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "SquareRootLimitPolyominoSitePerimeter.polyomino_min_site_perimeter_limit_and_bounds",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "SquareRootLimitPolyominoSitePerimeter.polyomino_min_site_perimeter_limit_and_bounds",
+        "details": [
+          "Real.sqrt"
+        ],
+        "kind": "junk_value_api"
+      }
+    ],
+    "nonvacuity": {
+      "SquareRootLimitPolyominoSitePerimeter.conjectured_constant_refuted": "True",
+      "SquareRootLimitPolyominoSitePerimeter.limit_enclosure": "True",
+      "SquareRootLimitPolyominoSitePerimeter.min_site_perimeter_attained": "True",
+      "SquareRootLimitPolyominoSitePerimeter.packing_suprema_well_defined": "True",
+      "SquareRootLimitPolyominoSitePerimeter.polyomino_min_site_perimeter_limit_and_bounds": "True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "SquareRootLimitPolyominoSitePerimeter.conjectured_constant_refuted": "687e0aa7f0442a9864c05f3d6dd2f46298987418104679e0800cffad4220b84c",
+      "SquareRootLimitPolyominoSitePerimeter.limit_enclosure": "2c3c835e32d0149a66a942b9e99a3ef74e9d99eedca81fded3cec9facf5f63b1",
+      "SquareRootLimitPolyominoSitePerimeter.min_site_perimeter_attained": "904af37c2097413f0a8234f7d83cab1e54dec4c711a10667a5ac7b728c2a1739",
+      "SquareRootLimitPolyominoSitePerimeter.packing_suprema_well_defined": "6ee2f78c7cd323b82307959c874f2fddc5ecdc7409529f80a593cd7b6efb1d9e",
+      "SquareRootLimitPolyominoSitePerimeter.polyomino_min_site_perimeter_limit_and_bounds": "d9cb9a14e29cbdda1e6ed6658b99c1b090607901d6b02f91be09169420536773"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "SquareRootLimitPolyominoSitePerimeter"
+}

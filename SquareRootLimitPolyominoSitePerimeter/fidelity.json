@@ -1,0 +1,208 @@
+{
+  "schema_version": 2,
+  "discipline": "pure-math",
+  "sources_sha256": "c691b4bdbce7a5578bd4cd68bab470a1bca5b392c63498e4f5039bc7d616a531",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "scope": {
+    "axiom_reports": 1604,
+    "compared_theorems": 5,
+    "supporting": 1599,
+    "note": "SquareRootLimitPolyominoSitePerimeter/Verify.lean runs #print axioms on 1,604 declarations: the 5 library theorems that prove the statements compared in Challenge.lean and 1,599 other declarations. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit."
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "is_main": true,
+      "informal_statement": "The exact limit through even perimeters is `lim_{p→∞} (B(p) - 3p/8)/√p = 1/(8√S)`. [Theorem context: The packing formula for the limit through even perimeters, its bounds, the finite inequality, the converse for positive area packings, uniform approximation and computability.]",
+      "lean_theorem": "SquareRootLimitPolyominoSitePerimeter.polyomino_min_site_perimeter_limit_and_bounds",
+      "lean_statement_sha256": "d9cb9a14e29cbdda1e6ed6658b99c1b090607901d6b02f91be09169420536773",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "The third conjunct of SquareRootLimitPolyominoSitePerimeter.polyomino_min_site_perimeter_limit_and_bounds states Filter.Tendsto (fun p : ℕ => ((SquareRootLimitPolyominoSitePerimeter.minSitePerim p : ℝ) - 3 * (p : ℝ) / 8) / √(p : ℝ)) (Filter.atTop ⊓ Filter.principal {p : ℕ | Even p}) (nhds (1 / (8 * √SquareRootLimitPolyominoSitePerimeter.continuumPackingSup))), proved by SquareRootLimitPolyominoSitePerimeter.site_limit (in SquareRootLimitPolyominoSitePerimeter/Limit.lean). Nontriviality of the filter Filter.atTop ⊓ Filter.principal {p : ℕ | Even p} is witnessed by the negated Filter.Tendsto conjunct of SquareRootLimitPolyominoSitePerimeter.conjectured_constant_refuted, and SquareRootLimitPolyominoSitePerimeter.minSitePerim p is attained for every even p ≥ 4 by SquareRootLimitPolyominoSitePerimeter.min_site_perimeter_attained. The theorem has zero outer binders, so witness_coverage is inapplicable."
+    },
+    {
+      "id": "C2a",
+      "is_main": true,
+      "informal_statement": "**C2. The numerical enclosure:** \"`1/39 ≤ S ≤ 15/512`\". [Theorem context: The packing formula for the limit through even perimeters, its bounds, the finite inequality, the converse for positive area packings, uniform approximation and computability.]",
+      "lean_theorem": "SquareRootLimitPolyominoSitePerimeter.polyomino_min_site_perimeter_limit_and_bounds",
+      "lean_statement_sha256": "d9cb9a14e29cbdda1e6ed6658b99c1b090607901d6b02f91be09169420536773",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "The first conjunct of SquareRootLimitPolyominoSitePerimeter.polyomino_min_site_perimeter_limit_and_bounds states (1 / 39 : ℝ) ≤ SquareRootLimitPolyominoSitePerimeter.continuumPackingSup ∧ SquareRootLimitPolyominoSitePerimeter.continuumPackingSup ≤ 15 / 512, proved by SquareRootLimitPolyominoSitePerimeter.one_div_39_le_sup (in SquareRootLimitPolyominoSitePerimeter/NumLower.lean) and SquareRootLimitPolyominoSitePerimeter.sup_le (in SquareRootLimitPolyominoSitePerimeter/Estimates.lean). All constants and non-strict real inequalities match verbatim. The theorem has zero outer binders, so witness_coverage is inapplicable."
+    },
+    {
+      "id": "C2b",
+      "is_main": true,
+      "informal_statement": "The normalized quotients converge through even perimeters to a number in [√(8/15), √39/8].",
+      "lean_theorem": "SquareRootLimitPolyominoSitePerimeter.limit_enclosure",
+      "lean_statement_sha256": "2c3c835e32d0149a66a942b9e99a3ef74e9d99eedca81fded3cec9facf5f63b1",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "SquareRootLimitPolyominoSitePerimeter.limit_enclosure (proved in SquareRootLimitPolyominoSitePerimeter/Limit.lean via SquareRootLimitPolyominoSitePerimeter.site_limit and SquareRootLimitPolyominoSitePerimeter.limit_bounds) states ∃ c : ℝ, Filter.Tendsto (fun p : ℕ => ((SquareRootLimitPolyominoSitePerimeter.minSitePerim p : ℝ) - 3 * (p : ℝ) / 8) / √(p : ℝ)) (Filter.atTop ⊓ Filter.principal {p : ℕ | Even p}) (nhds c) ∧ √(8 / 15) ≤ c ∧ c ≤ √39 / 8. Both endpoints and the filter match verbatim. The theorem has zero outer binders, so witness_coverage is inapplicable."
+    },
+    {
+      "id": "C3",
+      "is_main": false,
+      "informal_statement": "\"For every even integer `p ≥ 4` let `B(p)` be the minimum of `b(P)` for admissible `P` with `p(P) = p`, without area restriction\", with \"Every admissible `P` has an even `p(P) ≥ 4`\".",
+      "lean_theorem": "SquareRootLimitPolyominoSitePerimeter.min_site_perimeter_attained",
+      "lean_statement_sha256": "904af37c2097413f0a8234f7d83cab1e54dec4c711a10667a5ac7b728c2a1739",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "SquareRootLimitPolyominoSitePerimeter.min_site_perimeter_attained (proved in SquareRootLimitPolyominoSitePerimeter/Elementary.lean via SquareRootLimitPolyominoSitePerimeter.edgePerim_even, SquareRootLimitPolyominoSitePerimeter.four_le_edgePerim, and SquareRootLimitPolyominoSitePerimeter.minSitePerim_isLeast in SquareRootLimitPolyominoSitePerimeter/Outline.lean) proves both that every P : Finset (ℤ × ℤ) with SquareRootLimitPolyominoSitePerimeter.AdmissibleHoleFree P satisfies Even (SquareRootLimitPolyominoSitePerimeter.edgePerim P) ∧ 4 ≤ SquareRootLimitPolyominoSitePerimeter.edgePerim P and that for every even p ≥ 4, SquareRootLimitPolyominoSitePerimeter.minSitePerim p satisfies IsLeast on the set of SquareRootLimitPolyominoSitePerimeter.sitePerim P values over all admissible P with SquareRootLimitPolyominoSitePerimeter.edgePerim P = p and no restriction on P.card. Inner-hypothesis non-vacuity is witnessed by SquareRootLimitPolyominoSitePerimeter.Sanity.min_site_perimeter_attained_nonvacuous (in SquareRootLimitPolyominoSitePerimeter/Sanity.lean); the theorem has zero outer binders, so witness_coverage is inapplicable."
+    },
+    {
+      "id": "C4",
+      "is_main": false,
+      "informal_statement": "Let `S` be the supremum of `A` subject to `C ≤ 1`, over all such choices. Let `S_m` use at most `m` polygon sides and at most `m` rectangles, for integers `m ≥ 4`.",
+      "lean_theorem": "SquareRootLimitPolyominoSitePerimeter.packing_suprema_well_defined",
+      "lean_statement_sha256": "6ee2f78c7cd323b82307959c874f2fddc5ecdc7409529f80a593cd7b6efb1d9e",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "SquareRootLimitPolyominoSitePerimeter.packing_suprema_well_defined (proved in SquareRootLimitPolyominoSitePerimeter/Elementary.lean via SquareRootLimitPolyominoSitePerimeter.suprema_well_defined in SquareRootLimitPolyominoSitePerimeter/Square.lean) proves that SquareRootLimitPolyominoSitePerimeter.feasibleAreas is nonempty with IsLUB SquareRootLimitPolyominoSitePerimeter.feasibleAreas SquareRootLimitPolyominoSitePerimeter.continuumPackingSup, and that for every m ≥ 4, SquareRootLimitPolyominoSitePerimeter.feasibleAreasBounded m is nonempty with IsLUB (SquareRootLimitPolyominoSitePerimeter.feasibleAreasBounded m) (SquareRootLimitPolyominoSitePerimeter.continuumPackingSupBounded m). SquareRootLimitPolyominoSitePerimeter.IsSimplePolygon permits 180-degree collinear consecutive edges, which changes neither SquareRootLimitPolyominoSitePerimeter.polygonDisk nor SquareRootLimitPolyominoSitePerimeter.polygonLength while lowering side count, leaving both suprema identical; empty packings (k = 0) contribute area 0 and do not change either supremum. Inner-hypothesis non-vacuity is witnessed by SquareRootLimitPolyominoSitePerimeter.Sanity.packing_suprema_well_defined_nonvacuous (in SquareRootLimitPolyominoSitePerimeter/Sanity.lean); the theorem has zero outer binders, so witness_coverage is inapplicable."
+    },
+    {
+      "id": "C5",
+      "is_main": true,
+      "informal_statement": "\"`p(P) ≤ S D² + 200 D`\" \"for every admissible `P`, with `D = 8b(P) - 3p(P)`\". [Theorem context: The packing formula for the limit through even perimeters, its bounds, the finite inequality, the converse for positive area packings, uniform approximation and computability.]",
+      "lean_theorem": "SquareRootLimitPolyominoSitePerimeter.polyomino_min_site_perimeter_limit_and_bounds",
+      "lean_statement_sha256": "d9cb9a14e29cbdda1e6ed6658b99c1b090607901d6b02f91be09169420536773",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "The second conjunct of SquareRootLimitPolyominoSitePerimeter.polyomino_min_site_perimeter_limit_and_bounds quantifies over all P : Finset (ℤ × ℤ) with SquareRootLimitPolyominoSitePerimeter.AdmissibleHoleFree P and asserts (SquareRootLimitPolyominoSitePerimeter.edgePerim P : ℝ) ≤ SquareRootLimitPolyominoSitePerimeter.continuumPackingSup * (8 * (SquareRootLimitPolyominoSitePerimeter.sitePerim P : ℝ) - 3 * (SquareRootLimitPolyominoSitePerimeter.edgePerim P : ℝ)) ^ 2 + 200 * (8 * (SquareRootLimitPolyominoSitePerimeter.sitePerim P : ℝ) - 3 * (SquareRootLimitPolyominoSitePerimeter.edgePerim P : ℝ)), with subtraction in ℝ and no size cutoff. Proved by SquareRootLimitPolyominoSitePerimeter.finite_estimate (in SquareRootLimitPolyominoSitePerimeter/ChargeMain.lean), which also proves 0 ≤ D. Inner-hypothesis non-vacuity is witnessed by SquareRootLimitPolyominoSitePerimeter.Sanity.polyomino_min_site_perimeter_limit_and_bounds_nonvacuous (in SquareRootLimitPolyominoSitePerimeter/Sanity.lean); the theorem has zero outer binders, so witness_coverage is inapplicable."
+    },
+    {
+      "id": "C6",
+      "is_main": true,
+      "informal_statement": "\"for every fixed packing as above with `A > 0`, of any cost `C`, `limsup (8B(p) - 3p)/√p ≤ C/√A`\" through even `p`. [Theorem context: The packing formula for the limit through even perimeters, its bounds, the finite inequality, the converse for positive area packings, uniform approximation and computability.]",
+      "lean_theorem": "SquareRootLimitPolyominoSitePerimeter.polyomino_min_site_perimeter_limit_and_bounds",
+      "lean_statement_sha256": "d9cb9a14e29cbdda1e6ed6658b99c1b090607901d6b02f91be09169420536773",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "The fourth conjunct of SquareRootLimitPolyominoSitePerimeter.polyomino_min_site_perimeter_limit_and_bounds quantifies over all n k : ℕ and Q : SquareRootLimitPolyominoSitePerimeter.Packing n k with 0 < Q.area (with no restriction Q.cost ≤ 1) and proves both Filter.limsup (fun p : ℕ => (8 * (SquareRootLimitPolyominoSitePerimeter.minSitePerim p : ℝ) - 3 * (p : ℝ)) / √(p : ℝ)) (Filter.atTop ⊓ Filter.principal {p : ℕ | Even p}) ≤ Q.cost / √Q.area and the explicit ε-eventual upper bound ∀ ε > 0, ∀ᶠ p, ... ≤ Q.cost / √Q.area + ε, proved by SquareRootLimitPolyominoSitePerimeter.packing_converse (in SquareRootLimitPolyominoSitePerimeter/Main.lean). Inner-hypothesis non-vacuity is witnessed by SquareRootLimitPolyominoSitePerimeter.Sanity.polyomino_min_site_perimeter_limit_and_bounds_nonvacuous (in SquareRootLimitPolyominoSitePerimeter/Sanity.lean); the theorem has zero outer binders, so witness_coverage is inapplicable."
+    },
+    {
+      "id": "C7",
+      "is_main": true,
+      "informal_statement": "for every integer `n ≥ 1000`, put `M(n) = 2^(2^(n^40))`. Then `0 ≤ S - S_{M(n)} ≤ 1000/n`. [Theorem context: The packing formula for the limit through even perimeters, its bounds, the finite inequality, the converse for positive area packings, uniform approximation and computability.]",
+      "lean_theorem": "SquareRootLimitPolyominoSitePerimeter.polyomino_min_site_perimeter_limit_and_bounds",
+      "lean_statement_sha256": "d9cb9a14e29cbdda1e6ed6658b99c1b090607901d6b02f91be09169420536773",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "The fifth conjunct of SquareRootLimitPolyominoSitePerimeter.polyomino_min_site_perimeter_limit_and_bounds states that for every n : ℕ with 1000 ≤ n, 0 ≤ SquareRootLimitPolyominoSitePerimeter.continuumPackingSup - SquareRootLimitPolyominoSitePerimeter.continuumPackingSupBounded (2 ^ (2 ^ (n ^ 40))) and that difference is ≤ 1000 / (n : ℝ), proved by SquareRootLimitPolyominoSitePerimeter.error_nonneg (in SquareRootLimitPolyominoSitePerimeter/Exhaustion.lean) and SquareRootLimitPolyominoSitePerimeter.sup_sub_bounded_le (in SquareRootLimitPolyominoSitePerimeter/Rate.lean). Exponent parenthesization 2 ^ (2 ^ (n ^ 40)) matches right-associative 2^(2^(n^40)) and cutoff 1000 ≤ n matches verbatim. The theorem has zero outer binders, so witness_coverage is inapplicable."
+    },
+    {
+      "id": "C8",
+      "is_main": true,
+      "informal_statement": "\"The constant `S` is computable\", \"with each `S_m` obtainable by a finite real algebraic optimization. That is, `S_m` is a real algebraic number, and one algorithm compares it with any given rational number, for any given `m ≥ 4`.\". [Theorem context: The packing formula for the limit through even perimeters, its bounds, the finite inequality, the converse for positive area packings, uniform approximation and computability.]",
+      "lean_theorem": "SquareRootLimitPolyominoSitePerimeter.polyomino_min_site_perimeter_limit_and_bounds",
+      "lean_statement_sha256": "d9cb9a14e29cbdda1e6ed6658b99c1b090607901d6b02f91be09169420536773",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "The last four conjuncts of SquareRootLimitPolyominoSitePerimeter.polyomino_min_site_perimeter_limit_and_bounds prove (i) ∀ m : ℕ, 4 ≤ m → IsAlgebraic ℚ (SquareRootLimitPolyominoSitePerimeter.continuumPackingSupBounded m) via SquareRootLimitPolyominoSitePerimeter.bounded_algebraic (in SquareRootLimitPolyominoSitePerimeter/EncMain.lean); (ii) ComputablePred on (m, a, q) : ℕ × ℕ × ℕ for 4 ≤ m ∧ (a : ℝ) ≤ (q : ℝ) * SquareRootLimitPolyominoSitePerimeter.continuumPackingSupBounded m and for 4 ≤ m ∧ (q : ℝ) * SquareRootLimitPolyominoSitePerimeter.continuumPackingSupBounded m ≤ (a : ℝ) via SquareRootLimitPolyominoSitePerimeter.lower_comparison and SquareRootLimitPolyominoSitePerimeter.upper_comparison (in SquareRootLimitPolyominoSitePerimeter/EncMain.lean), which together with 0 < SquareRootLimitPolyominoSitePerimeter.continuumPackingSupBounded m from SquareRootLimitPolyominoSitePerimeter.bound_range (in SquareRootLimitPolyominoSitePerimeter/Compute.lean) uniformly determine trichotomy against every rational number; and (iii) SquareRootLimitPolyominoSitePerimeter.IsComputableReal SquareRootLimitPolyominoSitePerimeter.continuumPackingSup via SquareRootLimitPolyominoSitePerimeter.computable_sup (in SquareRootLimitPolyominoSitePerimeter/Rate.lean). The theorem has zero outer binders, so witness_coverage is inapplicable."
+    },
+    {
+      "id": "C9",
+      "is_main": true,
+      "informal_statement": "The quotients do not converge to 3/(2√2) through even perimeters and eventually lie strictly below it there. The value 3/(2√2) was this project's own conjecture, not one taken from a published source.",
+      "lean_theorem": "SquareRootLimitPolyominoSitePerimeter.conjectured_constant_refuted",
+      "lean_statement_sha256": "687e0aa7f0442a9864c05f3d6dd2f46298987418104679e0800cffad4220b84c",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "witness_coverage": "inapplicable",
+      "justification": "SquareRootLimitPolyominoSitePerimeter.conjectured_constant_refuted (proved in SquareRootLimitPolyominoSitePerimeter/Elementary.lean using SquareRootLimitPolyominoSitePerimeter.unitPlan_area, SquareRootLimitPolyominoSitePerimeter.unitPlan_cost, and SquareRootLimitPolyominoSitePerimeter.LatPacking.upper) proves both ¬ Filter.Tendsto (fun p : ℕ => ((SquareRootLimitPolyominoSitePerimeter.minSitePerim p : ℝ) - 3 * (p : ℝ) / 8) / √(p : ℝ)) (Filter.atTop ⊓ Filter.principal {p : ℕ | Even p}) (nhds (3 / (2 * √2))) and ∀ᶠ p : ℕ in Filter.atTop ⊓ Filter.principal {p : ℕ | Even p}, (SquareRootLimitPolyominoSitePerimeter.minSitePerim p : ℝ) < 3 * (p : ℝ) / 8 + 3 / (2 * √2) * √(p : ℝ). Both assertions and the constant 3 / (2 * √2) match verbatim. The theorem has zero outer binders, so witness_coverage is inapplicable."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "SquareRootLimitPolyominoSitePerimeter.IsComputableReal",
+      "kind": "division_operator",
+      "justification": "Safe: both real divisions in SquareRootLimitPolyominoSitePerimeter.IsComputableReal divide by (k : ℝ) + 1, which is strictly positive (at least 1) for every k : ℕ, so division by zero never occurs."
+    },
+    {
+      "declaration": "SquareRootLimitPolyominoSitePerimeter.IsComputableReal",
+      "kind": "nat_truncating_sub",
+      "justification": "Safe (static false positive): both subtractions in SquareRootLimitPolyominoSitePerimeter.IsComputableReal, namely x - ((f k : ℝ) - (g k : ℝ)) / ((k : ℝ) + 1) and (f k : ℝ) - (g k : ℝ), are carried out in ℝ after Nat.cast, not truncated natural subtraction."
+    },
+    {
+      "declaration": "SquareRootLimitPolyominoSitePerimeter.Packing.cost",
+      "kind": "division_operator",
+      "justification": "Safe: SquareRootLimitPolyominoSitePerimeter.Packing.cost divides SquareRootLimitPolyominoSitePerimeter.Packing.paidWidth Q by the nonzero real constant 2."
+    },
+    {
+      "declaration": "SquareRootLimitPolyominoSitePerimeter.conjectured_constant_refuted",
+      "kind": "division_operator",
+      "justification": "Safe: divisions in SquareRootLimitPolyominoSitePerimeter.conjectured_constant_refuted have denominators 8, 2 * √2, and √(p : ℝ). The constants are strictly positive, and √(p : ℝ) > 0 holds eventually along the filter Filter.atTop ⊓ Filter.principal {p : ℕ | Even p}, so the value at p = 0 cannot affect Filter.Tendsto or Filter.Eventually."
+    },
+    {
+      "declaration": "SquareRootLimitPolyominoSitePerimeter.conjectured_constant_refuted",
+      "kind": "junk_value_api",
+      "justification": "Safe: Real.sqrt in SquareRootLimitPolyominoSitePerimeter.conjectured_constant_refuted is applied only to (2 : ℝ) > 0 and (p : ℝ) ≥ 0, never to negative reals."
+    },
+    {
+      "declaration": "SquareRootLimitPolyominoSitePerimeter.conjectured_constant_refuted",
+      "kind": "nat_truncating_sub",
+      "justification": "Safe (static false positive): the subtraction (SquareRootLimitPolyominoSitePerimeter.minSitePerim p : ℝ) - 3 * (p : ℝ) / 8 in SquareRootLimitPolyominoSitePerimeter.conjectured_constant_refuted is real subtraction after Nat.cast."
+    },
+    {
+      "declaration": "SquareRootLimitPolyominoSitePerimeter.continuumPackingSup",
+      "kind": "junk_value_api",
+      "justification": "Safe: SquareRootLimitPolyominoSitePerimeter.packing_suprema_well_defined proves Set.Nonempty SquareRootLimitPolyominoSitePerimeter.feasibleAreas and IsLUB SquareRootLimitPolyominoSitePerimeter.feasibleAreas SquareRootLimitPolyominoSitePerimeter.continuumPackingSup (with upper bound 1 from SquareRootLimitPolyominoSitePerimeter.bddAbove_feasibleAreas in SquareRootLimitPolyominoSitePerimeter/Basic.lean), so sSup never falls back to its default value 0."
+    },
+    {
+      "declaration": "SquareRootLimitPolyominoSitePerimeter.continuumPackingSupBounded",
+      "kind": "junk_value_api",
+      "justification": "Safe: SquareRootLimitPolyominoSitePerimeter.packing_suprema_well_defined proves (SquareRootLimitPolyominoSitePerimeter.feasibleAreasBounded m).Nonempty and IsLUB (SquareRootLimitPolyominoSitePerimeter.feasibleAreasBounded m) (SquareRootLimitPolyominoSitePerimeter.continuumPackingSupBounded m) for every m ≥ 4. Every theorem referencing SquareRootLimitPolyominoSitePerimeter.continuumPackingSupBounded guards 4 ≤ m or evaluates at 2 ^ (2 ^ (n ^ 40)) with 1000 ≤ n (which is ≥ 4 by SquareRootLimitPolyominoSitePerimeter.complexity_ge in SquareRootLimitPolyominoSitePerimeter/Compute.lean), so sSup never hits its empty-set default in any stated theorem."
+    },
+    {
+      "declaration": "SquareRootLimitPolyominoSitePerimeter.limit_enclosure",
+      "kind": "division_operator",
+      "justification": "Safe: divisions in SquareRootLimitPolyominoSitePerimeter.limit_enclosure use nonzero real constants 8 and 15, and √(p : ℝ) which is strictly positive eventually along Filter.atTop ⊓ Filter.principal {p : ℕ | Even p}."
+    },
+    {
+      "declaration": "SquareRootLimitPolyominoSitePerimeter.limit_enclosure",
+      "kind": "junk_value_api",
+      "justification": "Safe: Real.sqrt in SquareRootLimitPolyominoSitePerimeter.limit_enclosure is applied only to nonnegative reals (p : ℝ) ≥ 0, (8 / 15 : ℝ) > 0, and (39 : ℝ) > 0."
+    },
+    {
+      "declaration": "SquareRootLimitPolyominoSitePerimeter.limit_enclosure",
+      "kind": "nat_truncating_sub",
+      "justification": "Safe (static false positive): the subtraction (SquareRootLimitPolyominoSitePerimeter.minSitePerim p : ℝ) - 3 * (p : ℝ) / 8 in SquareRootLimitPolyominoSitePerimeter.limit_enclosure takes place in ℝ after Nat.cast."
+    },
+    {
+      "declaration": "SquareRootLimitPolyominoSitePerimeter.minSitePerim",
+      "kind": "junk_value_api",
+      "justification": "Safe: SquareRootLimitPolyominoSitePerimeter.min_site_perimeter_attained proves that for every even p ≥ 4, SquareRootLimitPolyominoSitePerimeter.minSitePerim p satisfies IsLeast on the set of site perimeters of admissible polyominoes of edge perimeter p, ruling out the empty-set sInf default value 0 on the entire valid domain and on any tail of Filter.atTop ⊓ Filter.principal {p : ℕ | Even p}."
+    },
+    {
+      "declaration": "SquareRootLimitPolyominoSitePerimeter.polygonLength",
+      "kind": "nat_truncating_sub",
+      "justification": "Safe (static false positive): both subtractions in SquareRootLimitPolyominoSitePerimeter.polygonLength act on real vertex coordinates in ℝ × ℝ, not on ℕ."
+    },
+    {
+      "declaration": "SquareRootLimitPolyominoSitePerimeter.polyomino_min_site_perimeter_limit_and_bounds",
+      "kind": "division_operator",
+      "justification": "Safe: all denominators in SquareRootLimitPolyominoSitePerimeter.polyomino_min_site_perimeter_limit_and_bounds are positive constants (39, 512, 8), √(p : ℝ) (eventually strictly positive along Filter.atTop ⊓ Filter.principal {p : ℕ | Even p}), 8 * √SquareRootLimitPolyominoSitePerimeter.continuumPackingSup (strictly positive since 1 / 39 ≤ SquareRootLimitPolyominoSitePerimeter.continuumPackingSup), √Q.area (strictly positive under 0 < Q.area), or (n : ℝ) (at least 1000 under 1000 ≤ n)."
+    },
+    {
+      "declaration": "SquareRootLimitPolyominoSitePerimeter.polyomino_min_site_perimeter_limit_and_bounds",
+      "kind": "junk_value_api",
+      "justification": "Safe: Real.sqrt in SquareRootLimitPolyominoSitePerimeter.polyomino_min_site_perimeter_limit_and_bounds is applied only to (p : ℝ) ≥ 0, SquareRootLimitPolyominoSitePerimeter.continuumPackingSup ≥ 1 / 39 > 0, and Q.area > 0."
+    },
+    {
+      "declaration": "SquareRootLimitPolyominoSitePerimeter.polyomino_min_site_perimeter_limit_and_bounds",
+      "kind": "nat_truncating_sub",
+      "justification": "Safe (static false positive): every subtraction in SquareRootLimitPolyominoSitePerimeter.polyomino_min_site_perimeter_limit_and_bounds is real subtraction on ℝ (with all ℕ terms explicitly cast to ℝ before subtracting)."
+    }
+  ],
+  "shipped_source_files": 182
+}

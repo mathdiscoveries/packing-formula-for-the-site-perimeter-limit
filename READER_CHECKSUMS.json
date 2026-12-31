@@ -1,0 +1,934 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "source_sha256": "6be1d709faf486387e056e4c094aa1de1212bfe63e87ac0a01adc32d3e837bbc",
+      "source_lines": 99,
+      "reader_sha256": "be51a7c3307d943806475648a97f37a2ceb586c0002684ac9df69dd687a8c7d4",
+      "reader_lines": 144,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "CITATION.cff",
+      "source_sha256": "53687c62cf07cbd12a73a651a5baa6764e0fdab27ec64a9ca11dba9e896034ee",
+      "source_lines": 10,
+      "reader_sha256": "108d403ea96b7da2a6a698faa7ce4aca35d5a3995b53a13c18ba2318afb8470b",
+      "reader_lines": 11,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "163a96c9472d16e014fb75efedc4d0575b119dc730507cc69533d27af34807b1",
+      "source_lines": 96,
+      "reader_sha256": "c6155533012db07753d6f2c0d4e7b2451148860e74e0920413ab21583bfa3e8a",
+      "reader_lines": 98,
+      "summary": "reader prose normalized; reader checksum note added"
+    },
+    {
+      "path": "SquareRootLimitPolyominoSitePerimeter/Assembly.lean",
+      "source_sha256": "fefaa7d35aded00a35cf2334099a168031897232231c7bb6343e6b26002ed4bb",
+      "source_lines": 187,
+      "reader_sha256": "fefaa7d35aded00a35cf2334099a168031897232231c7bb6343e6b26002ed4bb",
+      "reader_lines": 187,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "1f42eaac08706136ed0cc9ea5421376db5bd93bd6af8d58c5da5765a134b2eba",
+      "dossier_code_sha256": "5f717fefe59098936838975b9be0cac50154e2e5f75c047153eba334a32e2bcb",
+      "dossier_doc_slots": [
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          99,
+          false,
+          "decl_doc"
+        ],
+        [
+          111,
+          false,
+          "decl_doc"
+        ],
+        [
+          136,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SquareRootLimitPolyominoSitePerimeter/ChargeMain.lean",
+      "source_sha256": "af835d64a1fac2873bf93a1631ab695c1a4ef583eb342462e9e98adbaf3c5825",
+      "source_lines": 127,
+      "reader_sha256": "af835d64a1fac2873bf93a1631ab695c1a4ef583eb342462e9e98adbaf3c5825",
+      "reader_lines": 127,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "489b7c14cd89b51862bfae4e432659fd01fac1c5478941bb937c2b2870f9a394",
+      "dossier_code_sha256": "fcde19e431c51fd8deb84170bb9570d932315f65ff98ab34a24b7edda185e4e3",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SquareRootLimitPolyominoSitePerimeter/ChargeStrip.lean",
+      "source_sha256": "5bd00b59ec75ca9ec0d1a7c2f55c0368fc7c66f44ed0f67fc7de3a288d08619d",
+      "source_lines": 441,
+      "reader_sha256": "5bd00b59ec75ca9ec0d1a7c2f55c0368fc7c66f44ed0f67fc7de3a288d08619d",
+      "reader_lines": 441,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "e55bec217de6e6df29d68ccdaa8b86c3e8f7941f914b8c06ac12ce3daa1ff63f",
+      "dossier_code_sha256": "80b5b7ca1f4bc8b075b29981310da9af1ee0ca398a10403d71b2834cd04aa011",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          17,
+          false,
+          "decl_doc"
+        ],
+        [
+          29,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "mod_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          126,
+          false,
+          "decl_doc"
+        ],
+        [
+          142,
+          false,
+          "decl_doc"
+        ],
+        [
+          177,
+          false,
+          "mod_doc"
+        ],
+        [
+          177,
+          false,
+          "decl_doc"
+        ],
+        [
+          179,
+          false,
+          "decl_doc"
+        ],
+        [
+          247,
+          false,
+          "decl_doc"
+        ],
+        [
+          282,
+          false,
+          "decl_doc"
+        ],
+        [
+          289,
+          false,
+          "decl_doc"
+        ],
+        [
+          332,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SquareRootLimitPolyominoSitePerimeter/Compute.lean",
+      "source_sha256": "bec8ff0675ea0178803c49fa2eb4dee4dc5e2b69a49526f498cc5e46a8fcdfc4",
+      "source_lines": 93,
+      "reader_sha256": "bec8ff0675ea0178803c49fa2eb4dee4dc5e2b69a49526f498cc5e46a8fcdfc4",
+      "reader_lines": 93,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "703911d43c358da6bb700c3b9069f183a546c9d1becdfa1768b17cfa5d7b1e4e",
+      "dossier_code_sha256": "ffb18daff48c647c21d523557fcf0829d2d1fc9e02b0b626508e77a337eb48b3",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SquareRootLimitPolyominoSitePerimeter/Elementary.lean",
+      "source_sha256": "e0f35a72981773363b09469341d5de03c27378c2649436a3749e5e74eeb50642",
+      "source_lines": 121,
+      "reader_sha256": "e0f35a72981773363b09469341d5de03c27378c2649436a3749e5e74eeb50642",
+      "reader_lines": 121,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "2b39c22a389a75deb57c72e75d2eb7f46eec6d98f62fed5cf60782dbc08b7b24",
+      "dossier_code_sha256": "85ea2c7f92ad00de2ff6a23ed848553ac76609bdac225a1395b7d1fdbf61f0cc",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          31,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SquareRootLimitPolyominoSitePerimeter/EncGeom.lean",
+      "source_sha256": "0fff9c8d6d4d34b4dc8c11ecbb9e3da7c83b804a67336c19ffb08ab2934348f7",
+      "source_lines": 176,
+      "reader_sha256": "0fff9c8d6d4d34b4dc8c11ecbb9e3da7c83b804a67336c19ffb08ab2934348f7",
+      "reader_lines": 176,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "a55e41fe287ddaa587ba714faf97a12aaafa116c89842338920816568c870853",
+      "dossier_code_sha256": "883da9a416a967196826f849563ae4ef5bfe77b4c0dc053e04e3b5d08ebcbbb9",
+      "dossier_doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          56,
+          false,
+          "mod_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "mod_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SquareRootLimitPolyominoSitePerimeter/Estimates.lean",
+      "source_sha256": "55bd2a7747c9311b2d0d10c9a47559cd7173404b6f647ebe20e53d19c2b6d322",
+      "source_lines": 119,
+      "reader_sha256": "55bd2a7747c9311b2d0d10c9a47559cd7173404b6f647ebe20e53d19c2b6d322",
+      "reader_lines": 119,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "3549e6b0b2b5b08b8ca2c95bab915a5d3fb4dd3bc218e386e7079406ab3e5351",
+      "dossier_code_sha256": "727c0f067627d4653e68e6ff103fa6fe93e6670ae86ef8c3708514ca27cb2e56",
+      "dossier_doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          27,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SquareRootLimitPolyominoSitePerimeter/GraphCost.lean",
+      "source_sha256": "e0a31ddf670d94682ed86a5d8345ad12f48655310d334dd18b13a39ebc76e937",
+      "source_lines": 114,
+      "reader_sha256": "e0a31ddf670d94682ed86a5d8345ad12f48655310d334dd18b13a39ebc76e937",
+      "reader_lines": 114,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "5e15f33d1ffdc132568bed71598fc9ffe0b745567b10b066a25b469809df9552",
+      "dossier_code_sha256": "af498bd885ee528e70f6bf52fd24b5b1f6fb11e333c8b6ddfd82d0b440248529",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SquareRootLimitPolyominoSitePerimeter/NumLower.lean",
+      "source_sha256": "34fe0f935742849b0509f76d328df1ed016161345556f8263b7bb1ad5b8ffa7d",
+      "source_lines": 459,
+      "reader_sha256": "34fe0f935742849b0509f76d328df1ed016161345556f8263b7bb1ad5b8ffa7d",
+      "reader_lines": 459,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "26b1b7bf82cf376fa01c081ca395ae6a10e4d434ae9c1344716b9f1f50188a30",
+      "dossier_code_sha256": "de8fedf870e645fc83367eee2360485cea34c850deeeac2431b9f9933de47ce1",
+      "dossier_doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "mod_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          177,
+          false,
+          "decl_doc"
+        ],
+        [
+          232,
+          false,
+          "mod_doc"
+        ],
+        [
+          232,
+          false,
+          "decl_doc"
+        ],
+        [
+          395,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SquareRootLimitPolyominoSitePerimeter/PaidGeometry.lean",
+      "source_sha256": "344380b64bf1aa5de796871a33a3cde6685e64aaf06e2fd5c9b37c438e8cef0f",
+      "source_lines": 122,
+      "reader_sha256": "344380b64bf1aa5de796871a33a3cde6685e64aaf06e2fd5c9b37c438e8cef0f",
+      "reader_lines": 122,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "c2150fdbdfeafa9871f8994608c59108817e63f64bd216601fee305ffa8ea442",
+      "dossier_code_sha256": "48746bfbd5583447cb1b5dac2c7f76ffe18cc01071948f0846cc6326ab2fe605",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SquareRootLimitPolyominoSitePerimeter/QEChain.lean",
+      "source_sha256": "e84e9f3a4326aba0c4ae7512a9d52e93b19759e213e3b10437c451891efee626",
+      "source_lines": 236,
+      "reader_sha256": "e84e9f3a4326aba0c4ae7512a9d52e93b19759e213e3b10437c451891efee626",
+      "reader_lines": 236,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "74beb865bbc238db93984d0b3fdd9da696cdfa37499d05c06b6b0dbc4bf2b736",
+      "dossier_code_sha256": "6b64aa9ba2f368c83201e7c3f1c1f3c3e55fc9bc38d682da1971c265f05fa383",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          131,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SquareRootLimitPolyominoSitePerimeter/RealAvoid.lean",
+      "source_sha256": "bf52e5477abd4231471d5b8bf7eddc5e3476ba98f262be6e940d399b762fe5b8",
+      "source_lines": 191,
+      "reader_sha256": "bf52e5477abd4231471d5b8bf7eddc5e3476ba98f262be6e940d399b762fe5b8",
+      "reader_lines": 191,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "64fa87700e1785d2ae38d94b55d5fc562ff21e167bb602736b685ecc421524b8",
+      "dossier_code_sha256": "cf43969eb25a8d097f2a45ca27cc0124c391d48b7f24a49846744ce0a84adfed",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SquareRootLimitPolyominoSitePerimeter/RealBase.lean",
+      "source_sha256": "c4e4940cfbcb9d8f48cedfafcef3415f213fe4878a0446867a8efb82a283e0a9",
+      "source_lines": 360,
+      "reader_sha256": "c4e4940cfbcb9d8f48cedfafcef3415f213fe4878a0446867a8efb82a283e0a9",
+      "reader_lines": 360,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "a1e840dd72f16c3da1dbb481ffce40479c7577e352e9ee01a301243c45cd01bf",
+      "dossier_code_sha256": "7730336515e784bdab9b745124c1c978a6941a2be2669d19dab686a4bafe345d",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          40,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          69,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ],
+        [
+          102,
+          false,
+          "decl_doc"
+        ],
+        [
+          167,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SquareRootLimitPolyominoSitePerimeter/RealCount.lean",
+      "source_sha256": "e1d93c521767b5e462bc1f958788e7d0f3f126d92d8bf9b556b9a25324802d86",
+      "source_lines": 636,
+      "reader_sha256": "e1d93c521767b5e462bc1f958788e7d0f3f126d92d8bf9b556b9a25324802d86",
+      "reader_lines": 636,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "c1fdc7bd2abd1038608face4a0087c0a3d94100302a55c420559546fcca95aa8",
+      "dossier_code_sha256": "d93d606a377d6714b2a4adff523977a4c2258bfced91bef3490f855c9120b2b5",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          152,
+          false,
+          "decl_doc"
+        ],
+        [
+          155,
+          false,
+          "decl_doc"
+        ],
+        [
+          161,
+          false,
+          "decl_doc"
+        ],
+        [
+          262,
+          false,
+          "decl_doc"
+        ],
+        [
+          338,
+          false,
+          "decl_doc"
+        ],
+        [
+          366,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SquareRootLimitPolyominoSitePerimeter/RealMain.lean",
+      "source_sha256": "e315473c7f261dde4f1ddb9a37b09aa2b7ec9c4f039803e6e0e3409174c08052",
+      "source_lines": 306,
+      "reader_sha256": "e315473c7f261dde4f1ddb9a37b09aa2b7ec9c4f039803e6e0e3409174c08052",
+      "reader_lines": 306,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "39f24f05b6c01798582bb4748eb62336bfb9081e5e2f7d181d760317c3007ad0",
+      "dossier_code_sha256": "61868bb15464f74329633109f4c7e39fd79d8d6da29fe5e133c95fcca77ec14b",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          170,
+          false,
+          "decl_doc"
+        ],
+        [
+          204,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SquareRootLimitPolyominoSitePerimeter/RealNodes.lean",
+      "source_sha256": "cd3a54c0aea8612b9b857d572ecee8f8268d1e94fc56f3e3dd64cf5fa0c921d5",
+      "source_lines": 371,
+      "reader_sha256": "cd3a54c0aea8612b9b857d572ecee8f8268d1e94fc56f3e3dd64cf5fa0c921d5",
+      "reader_lines": 371,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "0e05ef4ad45ffdaf0bf193ba4dc871ba200f748241b1936f6bb8bb632327849c",
+      "dossier_code_sha256": "cfeb97a898f92eafcf2a2cb3519c01d5d42eecd50a8100a21deca5eb622adec3",
+      "dossier_doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          52,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ],
+        [
+          91,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ],
+        [
+          210,
+          false,
+          "decl_doc"
+        ],
+        [
+          221,
+          false,
+          "decl_doc"
+        ],
+        [
+          230,
+          false,
+          "decl_doc"
+        ],
+        [
+          287,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SquareRootLimitPolyominoSitePerimeter/Regular.lean",
+      "source_sha256": "b7a9a47afe4d42cf8d641ac548aa4746d912849d806554d649d8b20828d0d0a3",
+      "source_lines": 160,
+      "reader_sha256": "b7a9a47afe4d42cf8d641ac548aa4746d912849d806554d649d8b20828d0d0a3",
+      "reader_lines": 160,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "d2373e55501c8046ddbc3c4d2d808f70bc6a9714c5a53b6b7a3b0bccf4f31658",
+      "dossier_code_sha256": "eb4355f9a9e6efc440d8efae0102c7d7fde0d234451e3c52d46d363964b488d8",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SquareRootLimitPolyominoSitePerimeter/SnapBox.lean",
+      "source_sha256": "2d4a47fd852c4f88782831f96bea7a84a2fb4ba9aa7b4a6bbb622cf000a0297c",
+      "source_lines": 220,
+      "reader_sha256": "2d4a47fd852c4f88782831f96bea7a84a2fb4ba9aa7b4a6bbb622cf000a0297c",
+      "reader_lines": 220,
+      "summary": "Comments edited after the audit; Lean code unchanged.",
+      "dossier_sha256": "b5a497e2e5289e13536c8e6f5f3d1fe289dcf27250bb508fc4134ab057ea3834",
+      "dossier_code_sha256": "9db5812c2d86d530a618f63094ef09a5cac4a2f17d1a23ba310413663e34cb2f",
+      "dossier_doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ]
+      ]
+    },
+    {
+      "path": "SquareRootLimitPolyominoSitePerimeter/fidelity-packet-record.json",
+      "source_sha256": "a8d849fd919b706479a3afa89d647dd289062c310c72321afddc9d130e483261",
+      "source_lines": 121,
+      "reader_sha256": "84c83d3781386fdc2e17df79ff7f5f2f08c8a99fbd3657fb9e605a443cbcc3f2",
+      "reader_lines": 116,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "SquareRootLimitPolyominoSitePerimeter/fidelity.json",
+      "source_sha256": "4b57c7b0a2e43f32b0d3fc6661ae90470429cab141403804d883f8a8478efc32",
+      "source_lines": 225,
+      "reader_sha256": "5580a1e37ae3409ae8c357ef881bc5dc96e39553fc4dfc5f6ceb9a878f3bd78f",
+      "reader_lines": 208,
+      "summary": "standalone reader metadata export; shipped source digests recomputed; reader prose normalized"
+    },
+    {
+      "path": "SquareRootLimitPolyominoSitePerimeter/receipt.json",
+      "source_sha256": "c72b5e34fd1436d0d5ef31038ab6d368a65b959d2b5c2417bb8a2e4e5e1ad8f9",
+      "source_lines": 11484,
+      "reader_sha256": "e3a4584f517aeedba72a4ed4a092ec25e1a197124062277aa417cc8c6107f3b6",
+      "reader_lines": 10864,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "formalization.yaml",
+      "source_sha256": "3d46c9bef2719573cd06ed473c39cbff1a9013e557c336547e6ca483554f67e2",
+      "source_lines": 306,
+      "reader_sha256": "0e744b49d5bc1e0bb87dbf8138535ef4722da71ae9383125f7cdfa11ea0b9425",
+      "reader_lines": 298,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "sources/litsearch.md",
+      "source_sha256": "ba768cfdf547aa500b7085062f03b8d2eea6e624fbd65a4353172aa6ab531c5c",
+      "source_lines": 89,
+      "reader_sha256": "2391347fde417ceec1bff27953994b4e503e320c7bd7e20f4b1ffe6c2321192b",
+      "reader_lines": 91,
+      "summary": "standalone reader metadata export"
+    },
+    {
+      "path": "sources/proof.md",
+      "source_sha256": "375db4beafda07308a09b4faa9f6ab390980380085d1e0a0ead4b18af781bcac",
+      "source_lines": 229,
+      "reader_sha256": "584c07aa9bbd71aaed038b151fea1e51f59a276d9af961a9e2b8b6e45e2de1e9",
+      "reader_lines": 229,
+      "summary": "reader prose normalized"
+    }
+  ]
+}

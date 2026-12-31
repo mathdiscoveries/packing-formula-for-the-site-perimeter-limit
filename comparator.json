@@ -1,0 +1,13 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "SquareRootLimitPolyominoSitePerimeter.polyomino_min_site_perimeter_limit_and_bounds",
+    "SquareRootLimitPolyominoSitePerimeter.limit_enclosure",
+    "SquareRootLimitPolyominoSitePerimeter.conjectured_constant_refuted",
+    "SquareRootLimitPolyominoSitePerimeter.min_site_perimeter_attained",
+    "SquareRootLimitPolyominoSitePerimeter.packing_suprema_well_defined"
+  ],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "enable_nanoda": false
+}
